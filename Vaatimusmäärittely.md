@@ -58,13 +58,17 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies. 
+
+###Profiili1
+
+Opiskelija on 24 - vuotias neljännen vuoden opiskelija Jyväskylän ammattikorkeakoulussa. Opiskelija on mies, asuu Jyväskylän keskustassa ja on saanut työpaikan opinnäytetyön tilaajalta. Opiskelijalla on kiire saada opinnäytetyö arvosteltavaksi ennen kesäkuun viimeistä arviointia. Opiskelijan tavoite opinnäytetyöstä on H3, koska ei ehdi panostaa opinnäytetyöhön enempää. Opiskelija on kotoisin Oulusta, jossa myös uusi työpaikka odottaa VTT:n kyberturvallisuuskeskuksessa.
+
+###Profiili2
+
+Opiskelija on 32- vuotias nainen Jyväskylästä. 
+
+
 
 ## Sidosryhmäkuva (Stakeholder map)
 
@@ -76,7 +80,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-![](ttos0100/stakeholders.PNG)
+![](https://github.com/outirantanen/ttos0100/blob/master/stakeholders.PNG)
 
 ## Asiakaspolku (Customer Journey)
 
