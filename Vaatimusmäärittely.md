@@ -40,7 +40,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Vaatimusmäärittelyn tilaaja on Jyväskylän ammattikorkeakoulun IT- instittuutin opettaja Karo Saharinen. 
 
 ### Vaatimusmäärittelyn toimittaja
 
@@ -62,13 +62,28 @@ Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana
 
 ###Profiili1
 
-Opiskelija on 24 - vuotias neljännen vuoden opiskelija Jyväskylän ammattikorkeakoulussa. Opiskelija on mies, asuu Jyväskylän keskustassa ja on saanut työpaikan opinnäytetyön tilaajalta. Opiskelijalla on kiire saada opinnäytetyö arvosteltavaksi ennen kesäkuun viimeistä arviointia. Opiskelijan tavoite opinnäytetyöstä on H3, koska ei ehdi panostaa opinnäytetyöhön enempää. Opiskelija on kotoisin Oulusta, jossa myös uusi työpaikka odottaa VTT:n kyberturvallisuuskeskuksessa.
+()[http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg]
+Opiskelija on 24 - vuotias neljännen vuoden opiskelija Jyväskylän ammattikorkeakoulussa. Opiskelija on mies, asuu Jyväskylän keskustassa ja on saanut työpaikan opinnäytetyön tilaajalta. Opiskelijalla on kiire saada opinnäytetyö arvosteltavaksi ennen kesäkuun viimeistä arviointia. Opiskelijan tavoite opinnäytetyöstä on H3, koska ei ehdi panostaa opinnäytetyöhön enempää. Opiskelija on kotoisin Oulusta, jossa myös uusi työpaikka odottaa VTT:n kyberturvallisuuskeskuksessa. Opiskelija2:n poikaystävä asuu Oulussa, he menivät viime syksynä kihloihin.
 
 ###Profiili2
 
-Opiskelija on 32- vuotias nainen Jyväskylästä. 
+Opiskelija on 36- vuotias nainen Jyväskylästä. Hänen suuntautumisensa on kyberturvallisuus. Opiskelija asuu Jyväskylässä. Opiskelija opiskelee iltaryhmässä, joten hänellä ei ole mahdollisuutta minkäänlaiseen normaaliin sosiaalisen elämään, ennenkuin hän on valmistunut. Opiskelija tavoittelee opinnäytetyöstä kiitettävää arvosaa, mutta ennenkuin hän pääsee tekemään opinnäytetyötä, hänen pitää löytää harjoittelupaikka ja opinnäytetyön aihe.Opiskelija on neljännen vuoden opiskelija, mutta ongelmaksi on muodostunut, että kyberturvallisuuden alan työpaikat toivovat ylempää AMK - tutkintoa ja sitähän tämä ei ole. Koska työ- tai harjoittelupaikka ei ole löytynyt, opiskelijalla on suuria motivaatio-ongelmia. Opiskelijalla on 4- vuotias lapsi, ja mies joka on töissä Paperitehtaalla.
 
+###Profiili3
 
+Ohjaaja1 omaa pitkän työhistorian alalta, silloin kun hän on opiskellut insinööritutkintoa, työpaikan löysi vain kysymällä, insinööritutkinto oli arvostettu ja kunnioitettu tutkinto. Töihin pääsi jo ensimmäisen opiskeluvuoden jälkeen. Ohjaaja1:llä on vastuulla lukukausittain noin 150 opiskelijaa, ohjaaja1 kokee, että hänellä ei riitä enää aika keskittyä opettamiseen, eikä kurssisuoritusten arviointiin. Kaikki aika menee opetustuloksia kirjatessa ja tuntiseurantakaavakkeita täyttäessä. 
+
+Koska ohjaaja1 kokee niin suurta stressiä ja painetta, hän kokee uuden opinnäytetyön koneellisen arvostelujärjestelmän helpottavan työtä. Ohjaaja1 toivoo, että opettaja saisi välillä myös valita omat ohjattavansa, eikä niitä aina vaan määrättäisi, koska sujuva yhteistyö opiskelijan kanssa lisää molempien työn miellekkyyttä. Ja onhan mielenkiintoisempaa osallistua opinnäytetyön ohjaamiseen, joka itseäkin kiinnostaa.
+
+###Profiili4
+
+Ohjaaja2:lla on kolme teini-ikäistä lasta. Ohjaaja2:n äidillä on juuri diaknosoitu Alzheimerin tauti, Ohjaaja2 toivoo voivansa viettää enemmän aikaa perheen kanssa, mutta koska iltaryhmiä koulussa on nykyään niin paljon, hän ehtii harvoin alkuillasta kotiin perheen luo. Työelämän ja perhe-elämän yhteensovittaminen on nykyisten työelämävaatimusten kanssa niin hankalaa. Salillekaan ei enää ehdi, kuin päivisin ennen työn alkua ja silloin sali on todella ahdas ja laitteet varattuja.
+
+Ohjaaja2 on helpottunut, koska häntä ei valittu opinnäytetyön varsinaiseksi ohjaajaksi, aika on muutenkin kortilla ja sitten pitää vielä korjailla opiskelijoiden tyylittelyvirheitä raportti-pohjassa. Eikö ne nyt vielä kolmen vuoden jälkeen ole oppineet kirjoitusohjelmaa käyttämään.
+
+###Profiili5
+
+Opinnäytetyön tilaaja on innostunut opinnäytetyöstä, sekä opiskelijan tuomista uusista näkemyksistä. Tilaaja on kiireinen pk-yrityksen toimitusjohtaja, jolla vaimo ja kaksi lasta. Heillä on myös 5- vuotias boxeri, jonka kanssa koko perhe harrastaaa aktiivisesti. Tilaajaa ei kiinnosta paperisten kaavakkeiden täyttö, miksi asioita ei voida hoitaa sähköisesti. "Aika on rahaa ja raha on ansaittava" on tämän Tilaajan motto.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
