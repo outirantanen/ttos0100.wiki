@@ -87,6 +87,16 @@ Ohjaaja2 on helpottunut, koska häntä ei valittu opinnäytetyön varsinaiseksi 
   
 Opinnäytetyön tilaaja on innostunut opinnäytetyöstä, sekä opiskelijan tuomista uusista näkemyksistä. Tilaaja on kiireinen pk-yrityksen toimitusjohtaja, jolla vaimo ja kaksi lasta. Heillä on myös 5- vuotias boxeri, jonka kanssa koko perhe harrastaaa aktiivisesti. Tilaajaa ei kiinnosta paperisten kaavakkeiden täyttö, miksi asioita ei voida hoitaa sähköisesti. "Aika on rahaa ja raha on ansaittava" on tämän Tilaajan motto.
 
+###Profiili6
+
+![](http://worldartsme.com/images/deadpool-clipart-1.jpg)
+
+Paha-Dude voi aiheuttaa prosessille pahoja uskottavuusongelmia, jos tietoturvasta ei ole huolehdittu.
+
+Paha-Dude muratautuu järjestelmiin, koska hän voi. Häntä ei kiinnosta yhteiskunnan moraalisäännöt, koska hän on niiden yläpuolella. Paha-Dude ei myöskään jaksa lähteä istumaan koulupenkille neljäksi vuodeksi, koska Paha-Dude kokee tietotaitonsa olevan korkeammalla kuin kenenkään muun. Paha-Dude nauttii, kun pääsee järjestelmiin sisälle tekemään tuhoja. Pahan-Duden päämäärä on muokata opinnäytetöiden sisältöjä ja mahdollisesti päästä näkemään salassapidettävää tutkimustulosta ja kiristää sillä kaikkia, tai ainakin myydä se tieto pillkahintaan, jotta saa ostettua uuden näytönohjaimen..
+
+Paha-Dude on ainakin median ja useimpien muidenkin oletuksien mukaan huppupäinen teinipoika, joka on ympäröity mustilla ja vihreillä valoilla ja ilmassa leijuu nollia ja ykkösiä. Rohkeimmat uskaltavat kuitenkin epäillä, että Paha-Dude näyttää keskiverto kansalaiselta, käy töissä ja hänellä on ystäviä ja perhe. Koripallon sijaan Paha-Dude on valittunut pelikentäksi ohjelmistot ja verkot, ja on omassa lajissaan suvereeni.
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
