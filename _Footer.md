@@ -1,0 +1,1 @@
+Outi Rantanen, K1496@student.jamk.fi, TTV15S6; Kyberturvallisuus.
