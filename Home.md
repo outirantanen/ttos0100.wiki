@@ -1,10 +1,11 @@
-TTOS0100 Kurssin harjoitustyö HT0
+TTOS0100 Kurssin harjoitustyö
 
-Tämä on harjoitustyön etusivu.
+Outi Rantanen, K1496. TTV15S6.
+
 
 # XXXX-palvelun vaatimusmäärittely
 
-![](http://www.oph.fi/download/121217_OPH_kielitivoli_hepo.jpg)
+![](http://www.biotalouskampus.fi/wp/wp-content/uploads/2015/08/jamk-logo.png)
 
 ### Tiedot
 
