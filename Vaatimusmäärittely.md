@@ -93,9 +93,11 @@ Opinnäytetyön tilaaja on innostunut opinnäytetyöstä, sekä opiskelijan tuom
 
 Paha-Dude voi aiheuttaa prosessille pahoja uskottavuusongelmia, jos tietoturvasta ei ole huolehdittu.
 
-Paha-Dude muratautuu järjestelmiin, koska hän voi. Häntä ei kiinnosta yhteiskunnan moraalisäännöt, koska hän on niiden yläpuolella. Paha-Dude ei myöskään jaksa lähteä istumaan koulupenkille neljäksi vuodeksi, koska Paha-Dude kokee tietotaitonsa olevan korkeammalla kuin kenenkään muun. Paha-Dude nauttii, kun pääsee järjestelmiin sisälle tekemään tuhoja. Pahan-Duden päämäärä on muokata opinnäytetöiden sisältöjä ja mahdollisesti päästä näkemään salassapidettävää tutkimustulosta ja kiristää sillä kaikkia, tai ainakin myydä se tieto pillkahintaan, jotta saa ostettua uuden näytönohjaimen..
+Paha-Dude murtautuu järjestelmiin, koska hän voi. Häntä ei kiinnosta yhteiskunnan moraalisäännöt, koska hän on niiden yläpuolella. Paha-Dude ei myöskään jaksa lähteä istumaan koulupenkille neljäksi vuodeksi, koska Paha-Dude kokee tietotaitonsa olevan korkeammalla kuin kenenkään muun. Paha-Dude nauttii, kun pääsee järjestelmiin sisälle tekemään tuhoja. Pahan-Duden päämäärä on muokata opinnäytetöiden sisältöjä ja mahdollisesti päästä näkemään salassapidettävää tutkimustulosta ja kiristää sillä kaikkia, tai ainakin myydä se tieto pillkahintaan, jotta saa ostettua uuden näytönohjaimen..
 
-Paha-Dude on ainakin median ja useimpien muidenkin oletuksien mukaan huppupäinen teinipoika, joka on ympäröity mustilla ja vihreillä valoilla ja ilmassa leijuu nollia ja ykkösiä. Rohkeimmat uskaltavat kuitenkin epäillä, että Paha-Dude näyttää keskiverto kansalaiselta, käy töissä ja hänellä on ystäviä ja perhe. Koripallon sijaan Paha-Dude on valittunut pelikentäksi ohjelmistot ja verkot, ja on omassa lajissaan suvereeni.
+Paha-Dude on ainakin median ja useimpien muidenkin oletuksien mukaan huppupäinen teinipoika, joka on ympäröity mustilla ja vihreillä valoilla ja ilmassa leijuu nollia ja ykkösiä. Rohkeimmat uskaltavat kuitenkin epäillä, että Paha-Dude näyttää keskiverto kansalaiselta, käy töissä ja hänellä on ystäviä ja perhe. Koripallon sijaan Paha-Dude on valinnut pelikentäksi ohjelmistot ja verkot, ja on omassa lajissaan suvereeni.
+
+Toisin kuin yleisesti oletetaan, Paha-Dude ei murtaudu verkkoon öisin, vaan seuraa milloin verkko on aktiivisimillaan ja piiloutuu muun verkkoliikenteen avulla. Paha-Dude myös laskee, milloin verkkoa ei todennäköisimmin ajeta alas pienistä poikkeavuuksista huolimatta.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
