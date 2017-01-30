@@ -19,13 +19,9 @@
 
 ## Johdatus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Toimeksiantona on rakentaa vaatimusmäärittely Jyväskylän ammattikorkeakoulun IT- instituutin opinnäytetyön käsittelyyn ja arvosteluprosessiin. Koko opinnäytetyön valmistumisprosessi on tarkoitus muokata kokonaan sähköiseksi. Kaikki opinnäytetyöhön liittyvät kaavakkeet ja sopimukset muokataan sähköiseen muotoon. Tämän prosessin toivotan parantavan opinnäytetöiden arvosteluprosessin tehokkuutta, joustavuutta ja laatua. Projektin toivotaan myös lisäävän arvosteluprosessin yhdenmukaisuutta ja helpottaa arvostelujem läpinäkyvyyttä. Sähköisen muodon toivon myös tuodan selkeyttää prosessin hahmottamiseen opiskelijalle, muutoksen jälkeen kaikki tarvittava tieto löytyy sähköisenä yhdestä paikasta ja opinnäytetyöpolusta tehdään järjestelmällinen polku, jota on helppo seurata aikataulutuksineen. Projektin on myös tarkoitus vähentää opinnäytetyön hallinnoliseen puoleen käytettävää aikaa ja resursseja.
+
+Lopputuloksena tulisi olla joustava ja looginen polku, jonka hahmottaminen on selkeää, aikataulujen noudattaminen helppoa sekä prosessin seurattavuus helpottuu. Opiskelija pystyy kokoajan seuraamaan omaa etenimistään ja seuraavat prosessin vaiheet ovat helposti hahmotettavissa. Ohjaajien kannalta opiskelijan ohjaaminen helpottuu ja joustavuus lisääntyy, koska opinnäytetyön eteneminen on seurattavissa sähköisen palvelun kautta. Työn tilaajalle tehdään oma arviointilomake, jossa arvostelukriteeristö on esitetty selkeästi ja ymmärrettävästä esimerkkeineen.
 
 
 ### Palvelukuvaus
@@ -44,7 +40,7 @@ Vaatimusmäärittelyn tilaaja on Jyväskylän ammattikorkeakoulun IT- instittuut
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Vaatimusmääriettlyn toimittaa Ohjelmiston suunnittelu - ja testaus kurssin TTOS0100 - opiskelijat.
 
 ## Asiakastarina
 
