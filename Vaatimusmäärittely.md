@@ -95,7 +95,7 @@ Toisin kuin yleisesti oletetaan, Paha-Dude ei murtaudu verkkoon öisin, vaan seu
 
 ###Profiili7
 
-Virainomainan valvoo ja velvottaa ammattikorkeakoulua noudattaamaan esimerkiksi seuraavia lakeja:
+Virainomainen valvoo ja velvottaa ammattikorkeakoulua noudattaamaan esimerkiksi seuraavia lakeja:
 
 - Asetus korkeakoulututkintojen järjestämisestä
 - Ammattikorkeakoululaki
