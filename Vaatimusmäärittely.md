@@ -150,7 +150,25 @@ Järjestelmään ei voi kirjautua sellainen taho, joka ei ole organisaation jäs
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-Käyttötapaukset. Tässä huomioituna käyttötapaus opiskelijan näkökulmasta. Opiskelija noudattaa opiskelijalle asetettua palvelupolkua. 
+Käyttötapaus I:  Tässä huomioituna käyttötapaus opiskelijan näkökulmasta. Opiskelija noudattaa opiskelijalle asetettua palvelupolkua.
+
+### JÄRJESTELMÄÄN KIRJAUTUMINEN
+
+Järjestelmään kirjautuessa syötetään organisaation sähköposti sekä esigeneroitu salasana. Kirjaumisen jälkeen salasana vaihdetaan. Salanan tulee olla vähintään 12 merkkiä pitkä, siinä tulee olla numeroita. Salasanaa ei tule luovuttaa muiden tietoon. 
+
+Jos järjestelmä ei hyväksy salasanaa, otetaan yhteys ylläpitoon.
+
+### HENKILÖTIETOJEN SYÖTTÄMINEN
+
+Järjestelmässä on opiskelijan esitiedot tallennettuna, opiskelija tarkistaa onko ne oikein, jos niissä on virhe, opiskelijan on käytävä korjaamassa henkilötiedot ASIO - järjestelmään.
+
+Opinnäytetyön ohjaaja tulee opiskelijan järjestelmänäkymään automatisoidusti järjestelmän kautta. Ohjaava opettaja ei välttämättä näy järjestelmässä heti opiskelijan luotua tunnukset. Se ei ole virhe, vaan ominaisuus.
+
+Järjestelmään syötetään tilaajaorganisaation tiedot manuaalisesti. Opiskelijan on syötettävä tiedot kerralla oikein, sillä tilaajan tietoja voi opiskelija muokata vain kerran, jos sattuu tekemään kirjoitusvirheen. Kun opinnäytetyö on edennyt järjestelmässä tarpeeksi pitkälle, tilaajaorganisaation eikä opiskelija tietoja voi enää muokata, muuta kuin ylläpidion toimesta. Se ei ole järjestelmä virhe, vaan järjetelmän ominaisuus.
+
+###TOTEUTUMINEN
+
+Opiskelija täyttää järjestelmän kalenteriin aikataulun ja toteutuksen etenemisen, jota ohjaaja voi seurata.
 
 ![]( )
 
