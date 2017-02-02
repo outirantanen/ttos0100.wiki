@@ -314,7 +314,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ER-kaavio
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](https://github.com/outirantanen/ttos0100/blob/master/pika-er.PNG)
 
 
 # Testauksen vaatimukset (Testing requirements)
