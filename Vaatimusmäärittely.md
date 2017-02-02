@@ -126,76 +126,59 @@ Sidosryhmään kuuluvat opiskelija, vertaisarvioija, kaksi ohjaajaa ( varsinaine
 
 ## Asiakaspolku (Customer Journey)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija valitsee opinnäytetyön aiheen, jonka jälkeen hänelle nimitetään kaksi ohjaajaa. Yrityksen /tilaajaorganisaation kanssa tehdään sopimukset ja opinnäytetyön toteutus voi alkaa. Opinnäytetyön kieliasu korjataan (korjauskehoitukset), jonka jälkeen opinnäytetyö testataan plagionnnin varalta. Jos opåinnäytetyö on valmis, se siirtyy arvosteltavaksi. Arvostelun jälkeen opinnäytetyö siirtyy julkiseen arkistoon, opinnäytetyölle voi tilata myös kannet. Opinnäytetyön kirjoittamisen jälkeen annetaan kypsyysnäyte. Kun kaikki vaiheet on suoritettu hyväksytysti, opiskelija valmistuu.
 
 ![](https://github.com/outirantanen/ttos0100/blob/master/karkea_polku.PNG)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
+Tuotteen pitää täyttää ennenkaikkea tietoturvavaatimukset, mutta myös yleiset vaatimukset käytettävyyden, saatavuuden sekä luotettavuuden osalta. Järjestelmän pitää vastata sille asetettuja saatavuusvaatimuksia. 
+
+Järjestelmään ei voi kirjautua sellainen taho, joka ei ole organisaation jäsen.
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Kirjautuminen | varmennus | Kuka vastaa | 
+| GENREQ002 | Arvosanan syöttö | varmennus | Kuka vastaa | 
+| GENREQ003 | Dokumentin salassapidettävä sisältö | varmennus | Kuka vastaa | 
+| GENREQ004 | Järjestelmään ei saa yhteyttä | saavutettavuus | Kuka vastaa | 
+| GENREQ005 | Tietokanta ei vastaa kyselyihin | eheys | Kuka vastaa | 
 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Käyttötapaukset. Tässä huomioituna käyttötapaus opiskelijan näkökulmasta. Opiskelija noudattaa opiskelijalle asetettua palvelupolkua. 
 
-![](https://openclipart.org/image/800px/svg_to_png/28058/cfry-Use-Case.png&disposition=attachment)
+![]( )
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
+- järjestelmän tulee antaa sähköposti-ilmoitus uusista tapahtumista työtilassa (ilmoitukset)
+- Järjestelmään pitää pystyä kirjautumaan, luomaan tunnukset sekä vaihtamaan salasanaa. 
+- Järjestelmään tulee pystyä syöttämään opinnäytetyön aihe, tilaaja, ohjaavat opettajat sekä alustavat päivämäärät
+- Järjestelmään tulee pystyä syöttämään tilaajan tiedot: organisaatio, etunimi, sukunimi, sähköpostiosoite, yrityksen osoitetiedot, puhelinnumero, vastuuhenkilö..
+- Järjestelmässä tulee voida tehdä sähköiset sopimukset opinnäytetyöstä
+- järjestelmässä tulee voida seurata opinnäytetyönetenemistä, antaa palautetta opinnäytetyöstä, kysyä ohjaajalta tarvittaessa
+- kaikki arvostelut tulee olla luettavissa järjestelmän kautta.
+ 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Henkilötietojen täyttäminen | kirjatuminen | Kuka vastaa | 
+| REQ002 | Tilaajan tietojen täyttäminen | Sopimus | Kuka vastaa | 
+| REQ005 | Arvostelu numeerisesti ja kirjallisesti | Arvostelun toteuttaminen | Kuka vastaa | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+- Järjestelmän tulee toimia JAMKin  tulostuspalvelun kanssa yhteen
+- järjestelmän tulee kerätä kirjautumistietoja ja havaita poikkeavuuksia automatisoidusti
+- järjestelmän pitää toimia mobiililaiteilla
+- järjestelmän tulee toimia useilla alustoilla, myös MACilla, myös VPN:n kanssa MACilla
+- Järjestelmän tulee tukea useita eri kieliä
 
 ### Suorituskyky? (Performance)
 
