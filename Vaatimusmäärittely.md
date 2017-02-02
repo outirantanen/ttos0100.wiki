@@ -99,6 +99,24 @@ Paha-Dude on ainakin median ja useimpien muidenkin oletuksien mukaan huppupäine
 
 Toisin kuin yleisesti oletetaan, Paha-Dude ei murtaudu verkkoon öisin, vaan seuraa milloin verkko on aktiivisimillaan ja piiloutuu muun verkkoliikenteen avulla. Paha-Dude myös laskee, milloin verkkoa ei todennäköisimmin ajeta alas pienistä poikkeavuuksista huolimatta.
 
+###Profiili7
+
+Virainomainan valvoo ja velvottaa ammattikorkeakoulua noudattaamaan esimerkiksi seuraavia lakeja:
+
+- Asetus korkeakoulututkintojen järjestämisestä
+- Ammattikorkeakoululaki
+- Valtioneuvoston asetus ammattikorkeakouluista
+- Laki opiskelijavalintarekisteristä, korkeakoulujen valtakunnallisesta tietovarannosta ja ylioppilastutkintorekisteristä 
+- Henkilötietolaki, - asetus
+- Laki yhdenvertaisuudesta
+- Työsuojelulaki
+- Salassapito
+- EU - lainsääntö (Sosiaali- ja terveysala)
+- Tietosuoja
+- Tekijänoikeudet
+.....
+
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
