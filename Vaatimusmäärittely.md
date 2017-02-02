@@ -26,13 +26,13 @@ Lopputuloksena tulisi olla joustava ja looginen polku, jonka hahmottaminen on se
 
 ### Palvelukuvaus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur? 
+Kyseessä on palvelu, jonka avulla opinnäytetyö etenemistä sekä arvostelua voidaan toteuttaa ja seurata sähköisesti.
+
+Palvelun käyttöoikeudet rajataan tarpeen vaatimalla tavalla (oppilasrekiskeri), järjestelmä vaatii kirjautumisen ja järjestelmään on mahdollista kirjautua vain koulun omasta opinnäytetyöverkosta tai VPN - yhteydellä. 
+
+Palvelu vaatii yhdet oppilasrekisteriin, asioon, ja opinnäytetyö ohjautuvat automaattisesti plagiointijärjestelmän kautta, opinnäytetyö ei etene arvosteluvaiheeseen, ennenkuin se täyttää annetut kriteerit. Annettu kriteetilista löytyy järjestelmästä, ja jokainen kohta pitää hyväksy erikseen niin opiskelijan kuin ohjaajan toimesta. 
+
+Palvelun ensirekisteröitymisen salasana luodaan satunnaisgeneraattorilla, ja se pitää muuttaa, ennenkuin järjestelmä antaa jatkaa prosessissa eteenpäin. Jokain opiskelija saa oman id:n joka kytketään opiskelijatunnukseen, opinnäytetyöhön ja omaan arviointiin. Ohjaava opettaja saa saman ID.n, jolla hän pääsee katsomaan tiettyä opinnäytetyöprosessia. Opiskelijan muita henkilötietoja ei säilytetä samassa kannassa.
 
 ### Vaatimusmäärittelytyön tilaaja
 
@@ -44,17 +44,11 @@ Vaatimusmääriettlyn toimittaa Ohjelmiston suunnittelu - ja testaus kurssin TTO
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä noin 600. JAMK tarjoaa yrityksille asiantuntijapalveluita: testaus, kehittäminen, analyysi sekä koulutusta. Opetustyönaohella. JAMKista valmistuu vuosittain x - määrä oppilaita, opinnäytetöitä tulee arvosteltavaksi x määrä jokaiselle opettajalle vuosittain. Vertaisarviointia käytetään x määrässä opinnäytetöiden arvostelussa. Opinnäytetöiden keskiarvo on x. JAMKista valmistuneista x määrä jatkaa ylemmän tason tutkintoon.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies. 
+Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrrää ja näin ollen pitkittää valmistumista.
 
 ###Profiili1
 
@@ -116,16 +110,17 @@ Virainomainan valvoo ja velvottaa ammattikorkeakoulua noudattaamaan esimerkiksi 
 - Tekijänoikeudet
 .....
 
+###Profiili8
+
+Ylläpito..
+
+###Profiili9
+
+Organisaatio...
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae 
-dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
-sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Sidosryhmään kuuluvat opiskelija, vertaisarvioija, kaksi ohjaajaa ( varsinainen ja tukiroolissa oleva), viranomainen, ylläpito, opinnäytetyön tilaaja sekä pahantahtoinen persoona x.
 
 ![](https://github.com/outirantanen/ttos0100/blob/master/kuvio.PNG)
 
