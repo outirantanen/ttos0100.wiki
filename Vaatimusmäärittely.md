@@ -77,6 +77,7 @@ Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana
 Opinnäytetyön tilaaja on innostunut opinnäytetyöstä, sekä opiskelijan tuomista uusista näkemyksistä. Tilaaja on kiireinen pk-yrityksen toimitusjohtaja, jolla vaimo ja kaksi lasta. Heillä on myös 5- vuotias boxeri, jonka kanssa koko perhe harrastaaa aktiivisesti. Tilaajaa ei kiinnosta paperisten kaavakkeiden täyttö, miksi asioita ei voida hoitaa sähköisesti. "Aika on rahaa ja raha on ansaittava" on tämän Tilaajan motto.
 
 ###Profiili6
+[Paha-Dude](Profiili VI)
  <img src = "http://worldartsme.com/images/deadpool-clipart-1.jpg" width ="200px"/> 
 
 
