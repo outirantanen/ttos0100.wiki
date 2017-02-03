@@ -2,10 +2,7 @@
 
 <img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
-Opiskelija on 36- vuotias nainen Jyväskylästä. 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
-
-  * Mrs Opiskelija2
+  * Mrs Opiskelija2 on 36 - vuotias nainen.
   * Opiskelija2 on neljännen vuoden opiskelija
   * Hänen suuntautumisensa on kyberturvallisuus. 
   * Opiskelija2 asuu Jyväskylässä. 
