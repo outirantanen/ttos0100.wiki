@@ -1,23 +1,24 @@
-# Profiili X
+##Profiili2
 
-Keksi näitä lisää!
+<img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
+Opiskelija on 36- vuotias nainen Jyväskylästä. 
 ![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Mrs Opiskelija2
+  * Opiskelija2 on neljännen vuoden opiskelija
+  * Hänen suuntautumisensa on kyberturvallisuus. 
+  * Opiskelija2 asuu Jyväskylässä. 
+  * Opiskelija opiskelee iltaryhmässä, joten hänellä ei ole mahdollisuutta minkäänlaiseen normaaliin sosiaalisen elämään, ennenkuin hän on valmistunut. 
+  * Opiskelija tavoittelee opinnäytetyöstä kiitettävää arvosanaa, mutta ennenkuin hän pääsee tekemään opinnäytetyötä, hänen pitää löytää harjoittelupaikka ja opinnäytetyön aihe. 
+  * Ongelmaksi on muodostunut, että kyberturvallisuuden alan työpaikat toivovat ylempää AMK - tutkintoa ja sitähän hänellä ei ole. Koska työ- tai harjoittelupaikka ei ole löytynyt, opiskelijalla on suuria motivaatio-ongelmia.
+  * Opiskelijalla on 4- vuotias lapsi, ja mies joka on töissä Paperitehtaalla.
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Oppilaitoksessa on käytössä monipuoliset tietotekniset välineet. Kotona ei mahdollisuutta käyttää kuin kirjoitusohjelmaa.
