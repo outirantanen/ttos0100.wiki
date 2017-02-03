@@ -16,4 +16,6 @@ Tilaaja on alan organisaatio tai työpaikka, jossa opinnäytetyö käsittelee jo
 
 Uhkatekijä uhkaa arvostelujärjestelmää tai tietojen luottamuksellisuutta.
 
-##Viranomainen valvoo lakien ja asetuksien noudattamista.
+##Viranomainen 
+
+Viranomainen valvoo lakien ja asetuksien noudattamista.
