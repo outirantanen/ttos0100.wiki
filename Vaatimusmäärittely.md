@@ -48,7 +48,7 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrrää ja näin ollen pitkittää valmistumista.
+Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrää ja näinollen pitkittää valmistumista.
 
 ###Profiili1
 [Mr Opiskelija](Profiili I)
@@ -69,12 +69,8 @@ Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana
  <img src = "http://www.pngmart.com/files/2/Luigi-PNG-Clipart.png" width ="200px"/> 
  
 
-  
-Ohjaaja2:lla on kolme teini-ikäistä lasta. Ohjaaja2:n äidillä on juuri diaknosoitu Alzheimerin tauti, Ohjaaja2 toivoo voivansa viettää enemmän aikaa perheen kanssa, mutta koska iltaryhmiä koulussa on nykyään niin paljon, hän ehtii harvoin alkuillasta kotiin perheen luo. Työelämän ja perhe-elämän yhteensovittaminen on nykyisten työelämävaatimusten kanssa niin hankalaa. Salillekaan ei enää ehdi, kuin päivisin ennen työn alkua ja silloin sali on todella ahdas ja laitteet varattuja.
-
-Ohjaaja2 on helpottunut, koska häntä ei valittu opinnäytetyön varsinaiseksi ohjaajaksi, aika on muutenkin kortilla ja sitten pitää vielä korjailla opiskelijoiden tyylittelyvirheitä raportti-pohjassa. Eikö ne nyt vielä kolmen vuoden jälkeen ole oppineet kirjoitusohjelmaa käyttämään.
-
 ###Profiili5
+[Tilaaja](Profiili V)
  <img src = "http://clipart-library.com/data_images/21050.jpg" width ="200px"/> 
 
   
