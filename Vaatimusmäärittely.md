@@ -51,50 +51,44 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrää ja näinollen pitkittää valmistumista.
 
 ###Profiili1
-[Mr Opiskelija](Profiili I)
+[Mr Opiskelija](Profiili I)      
+
 <img src = "http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg" width ="200px"/>
 
 ###Profiili2
-[Mrs Opiskelija2](Profiili II)
+[Mrs Opiskelija2](Profiili II)      
+
 <img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
 
 ###Profiili3
- [Ohjaaja1](Profiili III) 
+ [Ohjaaja1](Profiili III)       
+
  <img src = "http://worldartsme.com/images/paper-mario-clipart-1.jpg" width ="200px"/> 
 
 
 ###Profiili4
-[Ohjaaja2](Profiili IV)
+[Ohjaaja2](Profiili IV)     
+
  <img src = "http://www.pngmart.com/files/2/Luigi-PNG-Clipart.png" width ="200px"/> 
  
 
 ###Profiili5
-[Tilaaja](Profiili V)
+[Tilaaja](Profiili V)     
+
  <img src = "http://clipart-library.com/data_images/21050.jpg" width ="200px"/> 
 
 
 ###Profiili6
-[Paha-Dude](Profiili VI)
+[Paha-Dude](Profiili VI)    
+
+
  <img src = "http://worldartsme.com/images/deadpool-clipart-1.jpg" width ="200px"/> 
 
 
 ###Profiili7
 [Viranomainen](Profiili VII)
-Virainomainen valvoo ja velvottaa ammattikorkeakoulua noudattaamaan esimerkiksi seuraavia lakeja:
 
-- Asetus korkeakoulututkintojen järjestämisestä
-- Ammattikorkeakoululaki
-- Valtioneuvoston asetus ammattikorkeakouluista
-- Laki opiskelijavalintarekisteristä, korkeakoulujen valtakunnallisesta tietovarannosta ja ylioppilastutkintorekisteristä 
-- Henkilötietolaki, - asetus
-- Laki yhdenvertaisuudesta
-- Työsuojelulaki
-- Salassapito
-- EU - lainsääntö (Sosiaali- ja terveysala)
-- Tietosuoja
-- Tekijänoikeudet
-.....
 
 ###Profiili8
 
