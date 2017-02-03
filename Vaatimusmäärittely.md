@@ -51,10 +51,7 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrrää ja näin ollen pitkittää valmistumista.
 
 ###Profiili1
-
-<img src = "http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg" width ="200px"/>
-
-Opiskelija on 24 - vuotias neljännen vuoden opiskelija Jyväskylän ammattikorkeakoulussa. Opiskelija on mies, asuu Jyväskylän keskustassa ja on saanut työpaikan opinnäytetyön tilaajalta. Opiskelijalla on kiire saada opinnäytetyö arvosteltavaksi ennen kesäkuun viimeistä arviointia. Opiskelijan tavoite opinnäytetyöstä on H3, koska ei ehdi panostaa opinnäytetyöhön enempää. Opiskelija on kotoisin Oulusta, jossa myös uusi työpaikka odottaa VTT:n kyberturvallisuuskeskuksessa. Opiskelija2:n poikaystävä asuu Oulussa, he menivät viime syksynä kihloihin.
+[Mr Opiskelija](Profiili I)
 
 ###Profiili2
 
