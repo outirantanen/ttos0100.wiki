@@ -52,15 +52,15 @@ Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana
 
 ###Profiili1
 [Mr Opiskelija](Profiili I)
+<img src = "http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg" width ="200px"/>
 
 ###Profiili2
-
+[Mrs Opiskelija2](Profiili II)
 <img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
-Opiskelija on 36- vuotias nainen Jyväskylästä. Hänen suuntautumisensa on kyberturvallisuus. Opiskelija asuu Jyväskylässä. Opiskelija opiskelee iltaryhmässä, joten hänellä ei ole mahdollisuutta minkäänlaiseen normaaliin sosiaalisen elämään, ennenkuin hän on valmistunut. Opiskelija tavoittelee opinnäytetyöstä kiitettävää arvosaa, mutta ennenkuin hän pääsee tekemään opinnäytetyötä, hänen pitää löytää harjoittelupaikka ja opinnäytetyön aihe.Opiskelija on neljännen vuoden opiskelija, mutta ongelmaksi on muodostunut, että kyberturvallisuuden alan työpaikat toivovat ylempää AMK - tutkintoa ja sitähän tämä ei ole. Koska työ- tai harjoittelupaikka ei ole löytynyt, opiskelijalla on suuria motivaatio-ongelmia. Opiskelijalla on 4- vuotias lapsi, ja mies joka on töissä Paperitehtaalla.
 
 ###Profiili3
-  
+ [Ohjaaja1](Profiili III) 
  <img src = "http://worldartsme.com/images/paper-mario-clipart-1.jpg" width ="200px"/> 
 Ohjaaja1 omaa pitkän työhistorian alalta, silloin kun hän on opiskellut insinööritutkintoa, työpaikan löysi vain kysymällä, insinööritutkinto oli arvostettu ja kunnioitettu tutkinto. Töihin pääsi jo ensimmäisen opiskeluvuoden jälkeen. Ohjaaja1:llä on vastuulla lukukausittain noin 150 opiskelijaa, ohjaaja1 kokee, että hänellä ei riitä enää aika keskittyä opettamiseen, eikä kurssisuoritusten arviointiin. Kaikki aika menee opetustuloksia kirjatessa ja tuntiseurantakaavakkeita täyttäessä. 
 
