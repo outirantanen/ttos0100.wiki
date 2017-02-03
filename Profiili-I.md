@@ -1,23 +1,22 @@
 # Profiili X
 
-Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+###Profiili1
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+<img src = "http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg" width ="200px"/>
 
-  * Arvo: Uskalikot, vaikuttajat
 
+  * Mr Opiskelija
+  * Opiskelija on 24- vuotias. 
+  * Hän on neljännen vuoden opiskelija. 
+  * Hän asuu tällä hetkellä Jyväskylän keskustassa ja on saanut työpaikan opinnäytetyön tilaajalta. Opiskelijalla on kiire saada opinnäytetyö arvosteltavaksi ennen kesäkuun viimeistä arviointia. Opiskelijan tavoite opinnäytetyöstä on H3, koska ei ehdi panostaa opinnäytetyöhön enempää. 
+  * Opiskelija on kotoisin Oulusta, jossa myös uusi työpaikka odottaa VTT:n kyberturvallisuuskeskuksessa.
+  * Opiskelijan poikaystävä asuu Oulussa, he menivät viime syksynä kihloihin.
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Oppilaitoksessa on käytössä monipuoliset tietotekniset välineet, sekä laaja tukimateriaali. 
