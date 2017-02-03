@@ -1,6 +1,7 @@
 ##Viranomainen
 ```
-Virainomainen valvoo ja velvottaa ammattikorkeakoulua noudattaamaan esimerkiksi seuraavia lakeja:
+Virainomainen valvoo ja velvottaa ammattikorkeakoulua noudattaamaan
+ esimerkiksi seuraavia lakeja:
 
 - Asetus korkeakoulututkintojen järjestämisestä
 - Ammattikorkeakoululaki
