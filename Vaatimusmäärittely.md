@@ -48,7 +48,6 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 [Sidosryhmät](Sidosryhmät)
-Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrää ja näinollen pitkittää valmistumista.
 
 ###Profiili1
 [Mr Opiskelija](Profiili I)      
