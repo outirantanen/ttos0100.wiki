@@ -47,7 +47,7 @@ Vaatimusmääriettlyn toimittaa Ohjelmiston suunnittelu - ja testaus kurssin TTO
 Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä noin 600. JAMK tarjoaa yrityksille asiantuntijapalveluita: testaus, kehittäminen, analyysi sekä koulutusta. Opetustyönaohella. JAMKista valmistuu vuosittain x - määrä oppilaita, opinnäytetöitä tulee arvosteltavaksi x määrä jokaiselle opettajalle vuosittain. Vertaisarviointia käytetään x määrässä opinnäytetöiden arvostelussa. Opinnäytetöiden keskiarvo on x. JAMKista valmistuneista x määrä jatkaa ylemmän tason tutkintoon.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
+[Sidosryhmät](Sidosryhmät)
 Suomalainen korkeakouluopiskelija aloittaa opintonsa kekimäärin 20 - vuotiaana, mutta korkeakouluopiskelijoiden keski-ikä on 25 - vuotta. Opiskelija on siis noin 25 - vuotias, osa-aikatyössä käyvä nainen, it - alan opiskelja on mies, ilman osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiskelijoiden halua valmistua hyvissäajoin. Toisaalta opintolainan kasvatus saattaa lisätä myös osa-aika työskentelyn määrää ja näinollen pitkittää valmistumista.
 
 ###Profiili1
