@@ -239,7 +239,7 @@ Prototyypissä kirjaumisikkuna ja alustava luonnos sisältönäkymästä.
 
 [Linkki Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487256562188)
 
-![]()
+![](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
