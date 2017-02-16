@@ -237,7 +237,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Prototyypissä kirjaumisikkuna ja alustava luonnos sisältönäkymästä.
 
-![Linkki Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487256562188)
+[Linkki Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487256562188)
 
 ![]()
 
