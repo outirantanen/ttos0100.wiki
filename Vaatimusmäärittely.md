@@ -237,9 +237,9 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Prototyypissä kirjaumisikkuna ja alustava luonnos sisältönäkymästä.
 
-![](https://github.com/outirantanen/ttos0100/blob/master/mc_up.PNG)
+![Linkki Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487256562188)
 
-![](https://github.com/outirantanen/ttos0100/blob/master/mc_up_2.PNG)
+![]()
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
