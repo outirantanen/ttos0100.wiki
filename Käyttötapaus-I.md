@@ -1,7 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
+## Salasanan vaihtaminen
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Ensimmäisellä sisäänkirjautumiskerralla salasana vaihdetaan uuteen omaan salasanaan. 
 
 ## Kuva
 
