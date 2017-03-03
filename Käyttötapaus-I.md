@@ -2,23 +2,16 @@
 
 Ensimmäisellä sisäänkirjautumiskerralla salasana vaihdetaan uuteen omaan salasanaan. 
 
-## Kuva
+###Laatija	Outi Rantanen
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
-
-Alkuperäinen lähde: wikipedia.org
-
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * 28.2.2017 / 0.1.2
+  * Sisäänkirjautuminen/Salasanan hallinta
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Kirjautuja	Luku- ja kirjoitusoikeudet
+  * rooli 2	Tietokanta	Luku- ja kirjoitusoikeudet
+  * rooli 3	Admin	        Kaikki oikeudet
 
 ### Esitiedot/ehdot	
 
