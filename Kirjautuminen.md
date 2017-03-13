@@ -23,7 +23,7 @@ Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköp
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai prototyyppi
 
 ![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
-![Prototyyppi](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487257549446)
+[Prototyyppi](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487257549446)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
