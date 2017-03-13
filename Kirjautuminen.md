@@ -22,7 +22,8 @@ Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköp
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
+![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
