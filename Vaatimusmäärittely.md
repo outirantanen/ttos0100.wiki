@@ -245,7 +245,7 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Ominaisuuskuvaus) | | |
+| [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Kirjautuminen) | | |
 | [Aiheen syöttäminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Tilaajan tiedot ja lyhyt kuvaus yrityksestä](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Tilaajan tiedot](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
