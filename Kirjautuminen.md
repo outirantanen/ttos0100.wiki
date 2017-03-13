@@ -20,25 +20,24 @@ Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköp
 * Käyttäjä (opiskelija) kirjautuu järjestelmään ensimmäistä kertaa.
 * Ylläpidon tehtävän on varmistaa onnistunut/turvallinen siäänkirjautuminen.
 
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai prototyyppi
 
 ![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
-![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
+![Prototyyppi](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487257549446)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä ohjataan kirjautumisen jälkeen sivustolle, jolla salasana vaihdetaan
+* Salasanan tallentuu kanataan salattuna
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Salasanan voi luoda vain kerran ensimmäisen kirjautumisen yhteydessä.
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
+* Salasanalla on pituus - ja merkkivaatimuksia
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
