@@ -269,7 +269,7 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 
 ### Suuntaa-antava kuvaus :D (Deployment diagram )
 
-![](ttos0100/arkkitehtuuri.PNG)
+![](https://github.com/outirantanen/ttos0100/blob/master/arkkitehtuuri.PNG)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
