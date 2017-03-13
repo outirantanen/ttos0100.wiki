@@ -183,11 +183,11 @@ Järjestelmän suorituskyvyn pitää kattaa alussa Jyväskylän ammattikorkeakou
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Useita yhtäaikaisesti kirjautuneita ohjaajia | Suorituskyky | Kuka vastaa | 
-| REQ00x | Useita yhtäaikaisesti kirjautuneita opiskelijoita | Suorituskyky | Kuka vastaa | 
-| REQ00x | Useita yhtäaikaisia arviointi toimintoja | Suorituskyky | Kuka vastaa | 
-| REQ00x | Useita yhtäaikaisia kirjautumisia VPN - yhteydellä | Suorituskyky | Kuka vastaa | 
-| REQ00x | Useita yhtäaikaisia kirjautumisia ulkoverkosta (tilaajat) | Suorituskyky | Kuka vastaa | 
+| REQ00 | Useita yhtäaikaisesti kirjautuneita ohjaajia | Suorituskyky | Kuka vastaa | 
+| REQ01 | Useita yhtäaikaisesti kirjautuneita opiskelijoita | Suorituskyky | Kuka vastaa | 
+| REQ02 | Useita yhtäaikaisia arviointi toimintoja | Suorituskyky | Kuka vastaa | 
+| REQ03 | Useita yhtäaikaisia kirjautumisia VPN - yhteydellä | Suorituskyky | Kuka vastaa | 
+| REQ04 | Useita yhtäaikaisia kirjautumisia ulkoverkosta (tilaajat) | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus
 
@@ -195,39 +195,38 @@ Järjestelmä tulee rakentaa riittävän eheäksi kokonaisuudeksi, jotta tietoa 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Järjestelmän saavutettavuus asetetulla tasolla | Luotettavuus | Kuka vastaa | 
-| REQ00x | Järjestelmä on suojattu palvelunestohyökkäyksiltä | Luotettavuus | Kuka vastaa | 
-| REQ00x | Järjestelmän kirjautumisvaihetta ei pysty ohittamaan | Luotettavuus | Kuka vastaa | 
+| REQ00 | Tietokannas RAID0+1 | Luotettavuus | Kuka vastaa | 
+| REQ02 | Järjestelmän saavutettavuus asetetulla tasolla | Luotettavuus | Kuka vastaa | 
+| REQ02 | Järjestelmä on suojattu palvelunestohyökkäyksiltä | Luotettavuus | Kuka vastaa | 
+| REQ03 | Järjestelmän kirjautumisvaihetta ei pysty ohittamaan | Luotettavuus | Kuka vastaa | 
 
 
 ### Tietoturva
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Järjestelmän tietoturvan tulee kattaa järjestelmä laaja-alaisesti. Tietoturvan osalta testaukset tulee tehdä riittävän kattavan kattavasti, jotta järjestelmän eheys, saavutettavuus ja luotettavuus toteutuu halutulla tasolla. Järjestelmän tietoturva testaus tullaan testaamn säännöllisesti, järjestestelmän tietoturvaa testataan myös sovelluskehityksen määrätyissä vaiheissa. Kaikissa tietoturvatestauksissa noudatetaan annettua testaussuunnitelmaa. Kaikki havaitut pokeamat raportoidaan testaussuunnitelmassa sovitulla tavalla. 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQ00 | Sisäänkirjautumistavaihetta ei pysty ohittamaan | Tietoturva | Kuka vastaa | 
+| REQ01 | Salasana tulee päivittää ensimmäisen sisäänkirjautumisen yhteydessä | Tietoturva | Kuka vastaa | 
+| REQ02 | Tietokannat sijoitetaan omille palvelimilleen | Tietoturva | Kuka vastaa | 
+| REQ03 | Tietokantapalvelimella käytössä välimuisti, johon oma rajapinta | Tietoturva | Kuka vastaa | 
+| REQ04 | Tietokantaan ei pysty kirjautumaan kuin paikallisesti | Tietoturva | Kuka vastaa | 
+| REQ05 | Palvelimien verkkoliikenteen määrää seurataan automatisoidusti | Tietoturva | Kuka vastaa | 
+| REQ06 | Järjestelmä tunnistaa asetetut poikkeavuudet automatisoidusti | Tietoturva | Kuka vastaa | 
+| REQ07 | Sallitaan ainostaan HTTPS - yhteydet | Tietoturva | Kuka vastaa | 
 
 ### Käytettävyys
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Järjestelmän käyttöliittymä tulee yksinkertaiseksi ja helpoksi käyttää, käyttöliittymässä huomioidaan esteetömyysnäkökulmat. Käyttöliittymän suunnittelussa noudatetaan standardeja sekä suosituksia, käyttöliittymä rakennetaan hyväksihavaittujen käytäntöjen mukaisesti. Sivusto on skaalautuva, kykyaikainen ja kevyt.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00 | Esteettömyys | Käytettävyys | Kuka vastaa | 
+| REQ01 | Skaalautuvuus | Käytettävyys | Kuka vastaa | 
+| REQ00x | Standardit | Käytettävyys | Kuka vastaa | 
+| REQ00x | Saavutettavuus | Käytettävyys | Kuka vastaa | 
+| REQ00x | Kohtuuliset latausajat | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelun prototyyppi
@@ -242,9 +241,7 @@ Prototyypissä kirjaumisikkuna ja alustava luonnos sisältönäkymästä.
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lisääminen järjestelmään sekä opinnäytetöiden arviointi. Ylläpidon kannalta tärkeitä ominaisuuksia ovat tapahtumien seuraaminen, logitietojen listautuminen sekä järjestelmän eheys.
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
@@ -270,7 +267,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
-### Yleinen sijoittelunäkymä (Deployment diagram )
+### Suuntaa-antava kuvaus :D (Deployment diagram )
 
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
@@ -281,11 +278,10 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Varmuuskopiointi | Yllläpito | Kuka vastaa | 
+| REQ00x | Eheys | Tekninen | Kuka vastaa | 
+| REQ00x | Latausajat | Käytettävyys | Kuka vastaa | 
+| REQ00x | Saavutettavuus | Käytettävyys | Kuka vastaa | 
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
