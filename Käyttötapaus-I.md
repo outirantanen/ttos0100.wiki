@@ -31,27 +31,19 @@ Ensimmäisellä sisäänkirjautumiskerralla salasana vaihdetaan uuteen omaan sal
 Uusi annettu salasana ei vastaa salasanan uudelleenkirjoitus - kohdassa olevaa salasanaa. Järjestelmä pyytää käyttäjää syöttämään salasanat uudelleen.
 
 
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
+   * P2
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
+Järjestelmä ei hyväksy generoitua salasanaa tai kayttäjätunnusta ensimmäisen sisäänkirjautumisen yhteydessä. Järjestelmä pyytää käyttäjää kirjoittamaan käyttäjätunnuksen sekä sanlasanan uudelleen. Jos tilanne ei korjaannu, otetaan yhteys ylläpitoon. 
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Opiskelija saa luotua järjestelmään uuden salasanan. Salasanan tallennetaan kantaan salattuna. Opiskelija voi edetä järjestelmän käytössä.	
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys
 
-Esim. Muutoksia tehdään n.100/päivässä
+Lopullisessa versiossa muutoksia tehdään noin 2500 vuodessa, muutoksia tehdään alle 10 päivässä.
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
+### Muuta	
 
 
 # Lähde
