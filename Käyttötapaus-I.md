@@ -15,23 +15,22 @@ Ensimmäisellä sisäänkirjautumiskerralla salasana vaihdetaan uuteen omaan sal
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
+  * Järjestelmään on ennalta tallennettu generoitu salasana, sekä käyttäjänimi. Uusi salasana luodaaan kirjautumisen yhteydessä. Järjestelmä tarkistaa, että uusi salasana vastaa sille asetettuja ehtoja. Uuden salasanan luonnin yhteydessä luodaan myös käyttäjätunnusta vastaava ID, joka myöhemmin on ID, jolla opinnäytetyötä käsitellään järjestelmän sisällä.
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
-  * 2	Esim. Järjestelmä tarkistaa osoitetietojen oikeellisuuden (muodollinen tarkistus).
-  * 3	Esim.Järjestelmä hakee yleisrekisterijärjestelmästä (esim VTJ) asiakkaan osoitetiedot. Järjestelmä vertailee osoitetietoja.
-(P1)
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
+  * 1	Opiskelija kirjautuu järjestelmään automaattisesti generoidulla salasanalla.
+  * 2	Järjestelmä tarkistaa, että käyttäjätunnus ja salasanan täsmäävät.
+  * 3	opiskelija syöttää uuden salasanan järjestelmään.
+  * 4	Järjestelmä tallentaa hyväksytyn salasanan kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.	
 
 ### Poikkeukset
  
    * P1	
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
+Uusi annettu salasana ei vastaa salasanan uudelleenkirjoitus - kohdassa olevaa salasanaa. Järjestelmä pyytää käyttäjää syöttämään salasanat uudelleen.
+
+
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
 Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
 
