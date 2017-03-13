@@ -269,7 +269,7 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 
 ### Suuntaa-antava kuvaus :D (Deployment diagram )
 
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
+![](ttos0100/arkkitehtuuri.PNG)
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
