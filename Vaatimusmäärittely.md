@@ -177,32 +177,30 @@ Opiskelija täyttää järjestelmän kalenteriin aikataulun ja toteutuksen etene
 - järjestelmän tulee toimia useilla alustoilla, myös MACilla, myös VPN:n kanssa MACilla
 - Järjestelmän tulee tukea useita eri kieliä
 
-### Suorituskyky? (Performance)
+### Suorituskyky (Performance)
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Järjestelmän suorituskyvyn pitää kattaa alussa Jyväskylän ammattikorkeakoulun IT - instituutin opinnäytetyiden käsittely, alustava arvio kerralla "sisässä" olevista opinnäytetöistä on noin 200 opinnäytetyötä. Jolloin järjestelmän täytyy kestää noin 550 kirjautunutta käyttäjää. Käynnistysvaiheen jälkeen järjestelmän tulee kestää Jyväskylän ammattikorkeakoulun kaikkia alojen opinnäytetyöt. Opiskelijoita on noin 8000, joista arviolta neljäsosa tekee opinnäytetyötä yhtäaikaisesti. Toisaalta järjestelmän odotetaan nopeuttavan arviointiprosessia, jolloin järjestelmän sisässä ei olisi yhtäaikaisesti niin monta opinnäytetyötä.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Useita yhtäaikaisesti kirjautuneita ohjaajia | Suorituskyky | Kuka vastaa | 
+| REQ00x | Useita yhtäaikaisesti kirjautuneita opiskelijoita | Suorituskyky | Kuka vastaa | 
+| REQ00x | Useita yhtäaikaisia arviointi toimintoja | Suorituskyky | Kuka vastaa | 
+| REQ00x | Useita yhtäaikaisia kirjautumisia VPN - yhteydellä | Suorituskyky | Kuka vastaa | 
+| REQ00x | Useita yhtäaikaisia kirjautumisia ulkoverkosta (tilaajat) | Suorituskyky | Kuka vastaa | 
 
-### Luotettavuus?
+### Luotettavuus
 
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Järjestelmä tulee rakentaa riittävän eheäksi kokonaisuudeksi, jotta tietoa ei häviä järjestelmästä. Järjestelmän tulee estää kirjautuminen ei toivotuilta kirjautumisyrityksiltä. Järjestelmän tulee tarvittaessa kyetä noutamaan jo kertaalleen arvioitu opinnäytetyö arkistosta, koska mahdollinen valitusprosessi voi olla vireillä.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQ00x | Järjestelmän saavutettavuus asetetulla tasolla | Luotettavuus | Kuka vastaa | 
+| REQ00x | Järjestelmä on suojattu palvelunestohyökkäyksiltä | Luotettavuus | Kuka vastaa | 
+| REQ00x | Järjestelmän kirjautumisvaihetta ei pysty ohittamaan | Luotettavuus | Kuka vastaa | 
 
 
-### Tietoturva?
+### Tietoturva
 
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
@@ -318,10 +316,6 @@ ER-kaavio
 
 
 ### Dokumentit, standardit ja lähteet
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 
 *Lähteet*
