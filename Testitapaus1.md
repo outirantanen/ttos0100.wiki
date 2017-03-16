@@ -1,15 +1,42 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Ode
+  * Testitapauksen hyväksyjä: TestiPomo
+  * Luontipvm : 16.03.2017
 
 ### Päivityshistoria
 
-* versio 1.2 - 30.03.2016 - Tarhytti - testiaskeleet-kappale muutettu taulukkomuotoon & esimerkkejä lisätty
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 1.2 - 30.03.2016 - TestiPomo - testiaskeleet-kappale muutettu taulukkomuotoon & esimerkkejä lisätty
+* versio 1.1 - 22.03.2016 - TestiPomo - pohjaan tehty kosmeettisia muutoksia
+* versio 1.0 - 24.12.2015 - TestiPomo - testitapaus hyväksytty
+* versio 0.1 - 26.06.2015 - TestiPomo - testitapaus luotu
+
+toimi väärin (eli käyttöohjeen vastaisesti)
+käytä vääriä yhdistelmiä
+älä tee tarpeeksi
+älä tee mitään
+tee liikaa
+mutta älä unohda normaalitapauksiakaan!
+
+Tämän testin kohteena on koko järjestelmä sekä dokumentaatio ja muut ei-ohjelmistokomponentit. Kohteina ovat (vaatimusmäärittelyssä ja sopimuksessa erikseen mainittujen kohteiden lisäksi)
+
+toiminnallisuus
+käyttöliittymä
+opasteet
+käyttäjädokumentaatio
+lopetus virhetilanteissa
+kuormitus
+isot määrät
+turvallisuus
+suorituskyky
+liitettävyys
+ulkoiset liittymät
+luotettavuus
+toipumiskyky
+asennettavuus
+Järjestelmätestin on katettava kaikki edellä luetellut osa-alueet, vaikka niitä ei olisi erityisesti mainittu järjestelmän määrityksissä. Muuten näiden virheiden löytyminen tapahtuu järjestelmän varsinaisen käytön aikana, jolloin niiden korjaaminen tulee vielä kalliimmaksi.
+
+
 
 ### Testin kuvaus
 
