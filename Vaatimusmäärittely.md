@@ -258,7 +258,7 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 | [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-opn-j%C3%A4rjestelm%C3%A4%C3%A4n) | Tärkeä | Opinnäytetyön katselmus |
 | [itse arviointi]() | | |
 | [Arviointikriteerit]() | | |
-| [Tapahtumien seuraaminen]() | | |
+| [Tapahtumien seuraaminen](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-Tapahtumat) | Tärkeä | Ylläpito |
 
 
 
