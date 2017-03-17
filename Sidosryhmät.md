@@ -29,7 +29,7 @@ ammattikorkeakoulun kanssa tiivistä yhteistyötä.
 ```
 Uhkatekijä uhkaa arvostelujärjestelmää tai tietojen luottamuksellisuutta.
 ```
-##Viranomainen      
+## Viranomainen      
  [Viranomainen](https://github.com/outirantanen/ttos0100/wiki/Profiili-VII)
 ```
 Viranomainen valvoo lakien ja asetuksien noudattamista.
