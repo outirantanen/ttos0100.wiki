@@ -13,17 +13,17 @@
 
 ### Testin kuvaus
 
-1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.
-2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.
-3: Tarkista, että kirjautumiskenttiin voi syöttää vain vaatimusmäärittelyssä mainitut merkit/numerot.
-4: Testaa, jos kentät tai toinen kirjautumiskentistä on tyhjä.
-5: Testaa, jos yhteys ulkopuolisesta verkosta.
-6: Testaa, jos salasana unohtunut.
-7: Testaa, että kenttiin ei voi copy/pasteta. 
-8: Testaa, että eri alustoilla käytettäessä elementtejä ei katoa käyttöliittymästä.
-9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella.
-10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen.
-11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.     
+2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.     
+3: Tarkista, että kirjautumiskenttiin voi syöttää vain vaatimusmäärittelyssä mainitut merkit/numerot.      
+4: Testaa, jos kentät tai toinen kirjautumiskentistä on tyhjä.       
+5: Testaa, jos yhteys ulkopuolisesta verkosta.       
+6: Testaa, jos salasana unohtunut.      
+7: Testaa, että kenttiin ei voi copy/pasteta.          
+8: Testaa, että eri alustoilla käytettäessä elementtejä ei katoa käyttöliittymästä.      
+9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella.       
+10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen.        
+11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 %.       
 
 
 ### Testin tavoite
