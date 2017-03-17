@@ -87,8 +87,6 @@ Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luot
 
 ### Testiaskeleet (Test Steps)
 
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
-
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
 | 1: Kirjaudu väärällä tunnuksella. | Kirjautuminen ei onnistu. |
