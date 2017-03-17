@@ -18,7 +18,8 @@ Kun opiskelija on työstänyt opinnäytetyötä sopivaan pisteeseen, on aika lad
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Proto](https://github.com/outirantanen/ttos0100/blob/master/lataus.PNG)
+[Prototyyppiin](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487257549446)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
