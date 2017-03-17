@@ -1,25 +1,26 @@
 # Kirjautuminen
-
-* Ominaisuuden vastuuhenkilö: Ode
-* Status (Ehdotus)
-
+```
+Ominaisuuden vastuuhenkilö: Ode
+Status (Ehdotus)
+```
 ### Kuvaus
 
-Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköpostiosoite ja salasana ensimmäiselle kirjautumiselle on luoto generaattorilla, samaan tapaan kuin ammattikorkeakoulun opiskelijakohtaiseen SQl- kantaan kirjauduttaessa.
-
+```
+Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköpostiosoite 
+ja salasana ensimmäiselle kirjautumiselle on luoto generaattorilla, samaan tapaan 
+kuin ammattikorkeakoulun opiskelijakohtaiseen SQl- kantaan kirjauduttaessa.
+```
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-//Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)
+ [Kirjautuminen: Use Case](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)
 
 
-### Mahdolliset käyttäjätarinat (User Storys)
-
-* Käyttäjä (opiskelija) kirjautuu järjestelmään ensimmäistä kertaa.
-* Ylläpidon tehtävän on varmistaa onnistunut/turvallinen siäänkirjautuminen.
-
+### Käyttäjätarinat (User Storys)
+```
+ Käyttäjä (opiskelija) kirjautuu järjestelmään ensimmäistä kertaa.
+ Ylläpidon tehtävän on varmistaa onnistunut/turvallinen sisäänkirjautuminen.
+```
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai prototyyppi
 
 ![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
@@ -27,24 +28,24 @@ Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköp
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-
-* Käyttäjä ohjataan kirjautumisen jälkeen sivustolle, jolla salasana vaihdetaan
-* Salasanan tallentuu kanataan salattuna
-
+```
+1. Käyttäjä ohjataan kirjautumisen jälkeen sivustolle, jolla salasana vaihdetaan
+2. Salasanan tallentuu kanataan salattuna
+```
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Salasanan voi luoda vain kerran ensimmäisen kirjautumisen yhteydessä.
-
+```
+Salasanan voi luoda vain kerran ensimmäisen kirjautumisen yhteydessä.
+```
 ### Ominaisuuteen liittyvät rajaukset
-
-* Salasanalla on pituus - ja merkkivaatimuksia
-
+```
+Salasanalla on pituus - ja merkkivaatimuksia
+```
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Kirjautumisprosessi](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi)  | Use Case 1  | Ode |
 | [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
 | [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
 | [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
