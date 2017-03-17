@@ -26,8 +26,9 @@ Käyttäjän kannalta on edullista, että lataustapahtuma onnistuu, tiedot ei h�
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 ```
-1. Käyttäjälle tulee ilmoitus, kun lataus on onnistunut. Käyttäjälle tulee ilmoitus, jos lataus ei onnistunut.
-2. Ohjaajalle tulee ilmoitus opinnäytetöistä.
+1. Käyttäjälle tulee ilmoitus, kun lataus on onnistunut. 
+2. Käyttäjälle tulee ilmoitus, jos lataus ei onnistunut.
+3. Ohjaajalle tulee ilmoitus opinnäytetöistä.
 ```
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 ```
