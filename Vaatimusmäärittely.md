@@ -4,7 +4,16 @@
 ## Sisällysluettelo
 
 [Asiakastarina](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakastarina)     
-[Sidosryhmät ja profiilikuvaukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)      
+[Sidosryhmät ja profiilikuvaukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+0. [Sidosryhmät](https://github.com/outirantanen/ttos0100/wiki/Sidosryhm%C3%A4t)
+1. [Opiskelija1](https://github.com/outirantanen/ttos0100/wiki/Profiili-I) 
+2. [Opiskelija2](https://github.com/outirantanen/ttos0100/wiki/Profiili-II)
+3. [Ohjaaja1](https://github.com/outirantanen/ttos0100/wiki/Profiili-III) 
+4. [Ohjaaja2](https://github.com/outirantanen/ttos0100/wiki/Profiili-IV)
+5. [Tilaaja](https://github.com/outirantanen/ttos0100/wiki/Profiili-V)
+6. [Uhkaaja](https://github.com/outirantanen/ttos0100/wiki/Profiili-VI)
+7. [Viranomainen](https://github.com/outirantanen/ttos0100/wiki/Profiili-VII)
+     
 [Sidosryhmäkuva](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)      
 [Asiakaspolku](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakaspolku-customer-journey)      
 [Yleinen käyttötapaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)       
@@ -13,7 +22,7 @@
 [Palvelu MockUp](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelun-prototyyppi)      
 [Tärkeimmät ominaisuudet](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)          
 [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)      
-[Testaus ja laadunvarmistus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#testauksen-vaatimukset-testing-requirements)      
+[Testaus ja laadunvarmistus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#testauksen-vaatimukset-testing-requirements)     
 [Lähteet](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#dokumentit-standardit-ja-l%C3%A4hteet)      
 
 ## Johdatus
