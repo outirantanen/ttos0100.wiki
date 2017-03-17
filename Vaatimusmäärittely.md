@@ -5,6 +5,7 @@
 
 [Asiakastarina](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakastarina)     
 [Sidosryhmät ja profiilikuvaukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
+
 0. [Sidosryhmät](https://github.com/outirantanen/ttos0100/wiki/Sidosryhm%C3%A4t)
 1. [Opiskelija1](https://github.com/outirantanen/ttos0100/wiki/Profiili-I) 
 2. [Opiskelija2](https://github.com/outirantanen/ttos0100/wiki/Profiili-II)
