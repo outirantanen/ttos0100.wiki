@@ -1,7 +1,7 @@
 # Vaatimusmäärittely
 
 
-## Sisällysluettelo
+### Sisällysluettelo
 
 [Johdanto](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#johdatus)       
 [Palvelukuvaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#palvelukuvaus)                  
@@ -253,9 +253,9 @@ Järjestelmän käyttöliittymä tulee yksinkertaiseksi ja helpoksi käyttää, 
 |:-:|:-:|:-:|:-:|
 | REQ00 | Esteettömyys | Käytettävyys | Kuka vastaa | 
 | REQ01 | Skaalautuvuus | Käytettävyys | Kuka vastaa | 
-| REQ00x | Standardit | Käytettävyys | Kuka vastaa | 
-| REQ00x | Saavutettavuus | Käytettävyys | Kuka vastaa | 
-| REQ00x | Kohtuuliset latausajat | Käytettävyys | Kuka vastaa | 
+| REQ002 | Standardit | Käytettävyys | Kuka vastaa | 
+| REQ003 | Saavutettavuus | Käytettävyys | Kuka vastaa | 
+| REQ004 | Kohtuuliset latausajat | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelun prototyyppi
@@ -288,10 +288,9 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| 1.1.2010 [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-kirjautuminen)| Järjestelmään kirjautuminen | Ode | Tärkeä |
+| 1.4.2011 [Opinnäytetyö lisäys](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-opn-j%C3%A4rjestelm%C3%A4%C3%A4n) | Opinnäyteyön lataaminen järjestelmään | Ode | Tärkeä |
+| 15.4.2016 [Lokit](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-Tapahtumat) | järjestelmän tapahtumatiedot/seuranta | Ode | Tärkeä |
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
@@ -307,10 +306,10 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Varmuuskopiointi | Yllläpito | Kuka vastaa | 
-| REQ00x | Eheys | Tekninen | Kuka vastaa | 
-| REQ00x | Latausajat | Käytettävyys | Kuka vastaa | 
-| REQ00x | Saavutettavuus | Käytettävyys | Kuka vastaa | 
+| REQ001 | Varmuuskopiointi | Yllläpito | Ode | 
+| REQ002 | Eheys | Tekninen | Ode | 
+| REQ003 | Latausajat | Käytettävyys | Ode | 
+| REQ004 | Saavutettavuus | Käytettävyys | Ode | 
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
@@ -333,11 +332,11 @@ ER-kaavio
 
 
 
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
+### Tunnistetut riskit ja testikohteet
+```
+  Riski -> Testaustarve
+  Vaatimus -> Testaustarve
+```
 
 
 ### Dokumentit, standardit ja lähteet
