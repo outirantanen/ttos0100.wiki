@@ -126,11 +126,11 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 | ---------- | -------------- |
 | **1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.** | |    |
 | PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
-|** 2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.** |  |
+| **2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.** |  |
 | PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
 | **3: Tarkista, että kirjautumiskenttiin voi syöttää vain validit merkit/numerot.** |  |
 | PASS: Muiden merkkirivien lähettäminen palvelimelle ei onnistu. | FAIL: Merkkien lähettäminen onnistuu. |
-|** 4: Testaa, jos toinen kirjautumiskentistä on tyhjä.** |  |
+| **4: Testaa, jos toinen kirjautumiskentistä on tyhjä.** |  |
 | PASS Kirjautuminen ei etene. | FAIL Kirjautuminen etenee. |
 | **5: Testaa, jos molemmat kirjautumiskentistä on tyhjä.** |  |
 | PASS Kirjautuminen ei etene. | FAIL Kirjautuminen etenee. |
