@@ -5,7 +5,7 @@
 
 [Asiakastarina]()     
 [Sidosryhmät ja profiilikuvaukset]()      
-[Sidosryhmäkuva](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/_edit#palvelukuvaus)      
+[Sidosryhmäkuva](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#palvelukuvaus)      
 [Asiakaspolku]()      
 [Yleinen käyttötapaus]()       
 [Yleiset toiminnalliset vaatimukset]()      
