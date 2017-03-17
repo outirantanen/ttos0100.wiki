@@ -253,12 +253,12 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
 | [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Kirjautuminen) | Tärkeä | Ensimmäinen kirjautuminen järjestelmään |
-| [Aiheen syöttäminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Tilaajan tiedot ja lyhyt kuvaus yrityksestä](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Tilaajan tiedot](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [itse arviointi](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Arviointikriteerit](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Tapahtumien seuraaminen](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Aiheen syöttäminen]() | | |
+| [Tilaajan tiedot ja lyhyt kuvaus yrityksestä]() | | |
+| [Tilaajan tiedot]() | | |
+| [itse arviointi]() | | |
+| [Arviointikriteerit]() | | |
+| [Tapahtumien seuraaminen]() | | |
 
 
 
