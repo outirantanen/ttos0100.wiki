@@ -26,9 +26,9 @@
    
 [Tärkeimmät ominaisuudet](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)   
  
-1. []()
-2. []()
-3. []()
+1. [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-kirjautuminen)
+2. [Tiedoston lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-opn-j%C3%A4rjestelm%C3%A4%C3%A4n)
+3. [Tapahtumat](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-Tapahtumat)
       
 [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)      
 [Testaus ja laadunvarmistus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#testauksen-vaatimukset-testing-requirements)     
