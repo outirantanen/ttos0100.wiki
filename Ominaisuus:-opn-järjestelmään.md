@@ -1,0 +1,59 @@
+# Opinnäytetyön lataaminen järjestelmään
+
+* Ominaisuuden vastuuhenkilö: Ode
+* Status (Ehdotus)
+
+### Kuvaus
+
+Kun opiskelija on työstänyt opinnäytetyötä sopivaan pisteeseen, on aika ladata se arviointijärjestelmään, jotta ohjaaja1 voi seurata sen edistystä sekä antaa neuvoja.
+
+
+### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+
+* [Use Case 1]()
+
+### Mahdolliset käyttäjätarinat (User Storys)
+
+* Käyttäjän kannalta on edullista, että lataustapahtuma onnistuu, tiedot ei häviä ja muotoiluja ei katoa. Jatkon kannalta oleellista on, että opinnäytetyö ei poistu järjestelmästä, työtä ei voi muokata järjestelmän muut käyttäjät, eikä opinnäytetyö näy muille käyttäjille.
+
+### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
+
+![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+
+
+### Ominaisuuteen liittyvät toiminnalliset vaatimukset
+
+* Käyttäjälle tulee ilmoitus, kun lataus on onnistunut. Käyttäjälle tulee ilmoitus, jos lataus ei onnistunut.
+* Ohjaajalle tulee ilmoitus opinnäytetöistä.
+
+### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+
+* Opinnäytetyön voi ladata järjestelmään vain tietyissä formaateissa.
+* Käyttäjän täytyy olla kirjautuneena JAMKin verkkoon.
+
+### Ominaisuuteen liittyvät rajaukset
+
+* Maksimi latausaika on rajoitettu.
+* Latauksen voi tehdä vain kirjautuneena tietystä käyttäjäryhmästä.
+
+
+### Ominaisuuuteen liittyävät testitapaukset
+
+| Testi  | Testin lähde  | Kuka vastaa  |
+|:-: | :-:|:-:|
+| [Testitapaus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 1  |  |
+| [Testitapaus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+| [Testitapaus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Use Case 2 |  |
+| [Testitapaus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  | Vaatimus REQ001 |  |
+| [Testitapaus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+| [Testitapaus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-testitapaus.md)  |  |  |
+
+
+###  Aikataulu
+
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
+
+
+
