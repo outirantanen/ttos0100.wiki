@@ -33,7 +33,7 @@
 [Palvelun/ohjelmiston arkkitehtuuri](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)      
 [Testaus ja laadunvarmistus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#testauksen-vaatimukset-testing-requirements)    
 
-[Testaus: Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi) 
+1. [Testaus: Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi) 
 
 [Lähteet](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#dokumentit-standardit-ja-l%C3%A4hteet)      
 
