@@ -2,7 +2,7 @@
 
 Ensimmäisellä sisäänkirjautumiskerralla salasana vaihdetaan uuteen omaan salasanaan. 
 
-### Laatija	Outi Rantanen
+#### Laatija: 	Outi Rantanen
 ```
   28.2.2017 / 0.1.2
   Sisäänkirjautuminen/Salasanan hallinta
