@@ -5,18 +5,25 @@
   ### Mrs Opiskelija2 
 
 ```
-* 36 - vuotias nainen
-* Opiskelija2 on neljännen vuoden opiskelija
+* 36 - vuotias nainen.
+
+* Opiskelija2 on neljännen vuoden opiskelija.
+
 * Hänen suuntautumisensa on kyberturvallisuus. 
+
 * Opiskelija2 asuu Jyväskylässä. 
+
 * Opiskelija opiskelee iltaryhmässä, joten hänellä ei ole mahdollisuutta
-  minkäänlaiseen normaaliin sosiaalisen elämään, ennenkuin hän on valmistunut. 
+  minkäänlaiseen normaaliin sosiaalisen elämään, ennenkuin hän on valmistunut.
+ 
 * Opiskelija tavoittelee opinnäytetyöstä kiitettävää arvosanaa, mutta ennenkuin
   hän pääsee tekemään opinnäytetyötä, hänen pitää löytää harjoittelupaikka ja
-  opinnäytetyön aihe. 
+  opinnäytetyön aihe.
+ 
 * Ongelmaksi on muodostunut, että kyberturvallisuuden alan työpaikat toivovat 
   ylempää AMK - tutkintoa ja sitähän hänellä ei ole. Koska työ- tai harjoittelupaikka
   ei ole löytynyt, opiskelijalla on suuria motivaatio-ongelmia.
+
 * Opiskelijalla on 4- vuotias lapsi, ja mies joka on töissä Paperitehtaalla.
 ```
 
