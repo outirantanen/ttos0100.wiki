@@ -1,12 +1,16 @@
 # Tapahtumien seuraaminen ja lokitiedot
-
-* Ominaisuuden vastuuhenkilö: Ode
-* Status (Ehdotus)
-
+```
+Ominaisuuden vastuuhenkilö: Ode
+Status (Ehdotus)
+```
 ### Kuvaus
-
-Järjestelmän turvallisuuden vuoksi, kirjautumistiedot, ajat sekä tapahtumat tallentuvat järjestelmään. Järjestelmässä on jälitettävissä, kuka järjestelmän on kirjautunut, mistä ja milloin. Järjestelmä myös seuraa tapahtumat: lataukset, kommentit, tietojen selailut ja kenen tietoja on käsitelty.
-
+```
+Järjestelmän turvallisuuden vuoksi, kirjautumistiedot, ajat 
+sekä tapahtumat tallentuvat järjestelmään. Järjestelmässä on 
+jälitettävissä, kuka järjestelmän on kirjautunut, mistä ja 
+milloin. Järjestelmä myös seuraa tapahtumat: lataukset, 
+kommentit, tietojen selailut ja kenen tietoja on käsitelty.
+```
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
@@ -14,25 +18,27 @@ Järjestelmän turvallisuuden vuoksi, kirjautumistiedot, ajat sekä tapahtumat t
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
-
-* Järjestelmän turvallisuuden ja luotettavuuden kannalta on oleelista seurata ja tallentaa lokitietoja.
-
+```
+Järjestelmän turvallisuuden ja luotettavuuden kannalta on oleelista seurata ja tallentaa lokitietoja.
+```
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-
-* Käyttäjä ei pysty poistamaan tai näkemään lokitietoja.
-
+```
+Käyttäjä ei pysty poistamaan tai näkemään lokitietoja.
+```
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
+```
+1. Järjestelmän logitietoja seurataan automatisoidusti, 
+   useat kirjautumisyritykset tietyllä käyttäjätunnuksella 
+   eivät ole sallittuja. Järjestelmä lukitsee ulos käyttäjän.
 
-* Järjestelmän logitietoja seurataan automatisoidusti, useat kirjautumisyritykset tietyllä käyttäjätunnuksella eivät ole sallittuja. Järjestelmä lukitsee ulos käyttäjän.
-
-* Järjestelmä havaitsee poikkevan suuret liikennemäärät.
-
+2. Järjestelmä havaitsee poikkevan suuret liikennemäärät.
+```
 
 ### Ominaisuuteen liittyvät rajaukset
-
-* Lokitietoja voi hakea järjestelmästä vain ylläpidon toimesta.
-
+```
+Lokitietoja voi hakea järjestelmästä vain ylläpidon toimesta.
+```
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
