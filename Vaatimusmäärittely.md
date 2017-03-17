@@ -4,7 +4,8 @@
 ## Sisällysluettelo
 
 * [Asiakastarina]()
-* [Sidosryhmät ja profiilikuvaukset](## Sidosryhmät)
+
+* [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
@@ -49,51 +50,57 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 [Sidosryhmät](Sidosryhmät)
 
-###Profiili1
+### Profiili1
+
 [Mr Opiskelija](Profiili I)      
 
 <img src = "http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg" width ="200px"/>
 
-###Profiili2
+### Profiili2
+
 [Mrs Opiskelija2](Profiili II)      
 
 <img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
 
-###Profiili3
+### Profiili3
  [Ohjaaja1](Profiili III)       
 
  <img src = "http://worldartsme.com/images/paper-mario-clipart-1.jpg" width ="200px"/> 
 
 
-###Profiili4
+### Profiili4
+
 [Ohjaaja2](Profiili IV)     
 
  <img src = "http://www.pngmart.com/files/2/Luigi-PNG-Clipart.png" width ="200px"/> 
  
 
-###Profiili5
+### Profiili5
+
 [Tilaaja](Profiili V)     
 
  <img src = "http://clipart-library.com/data_images/21050.jpg" width ="200px"/> 
 
 
-###Profiili6
+### Profiili6
+
 [Paha-Dude](Profiili VI)    
 
 
  <img src = "http://worldartsme.com/images/deadpool-clipart-1.jpg" width ="200px"/> 
 
 
-###Profiili7
+### Profiili7
+
 [Viranomainen](Profiili VII)
 
 
-###Profiili8
+### Profiili8
 
 Ylläpito..
 
-###Profiili9
+### Profiili9
 
 Organisaatio...
 
