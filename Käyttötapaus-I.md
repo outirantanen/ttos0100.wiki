@@ -16,9 +16,13 @@ Ensimmäisellä sisäänkirjautumiskerralla salasana vaihdetaan uuteen omaan sal
 |**Admin**|	        Kaikki oikeudet|
 
 ### Esitiedot/ehdot	
-
-Järjestelmään on ennalta tallennettu generoitu salasana, sekä käyttäjänimi. Uusi salasana luodaaan kirjautumisen yhteydessä. Järjestelmä tarkistaa, että uusi salasana vastaa sille asetettuja ehtoja. Uuden salasanan luonnin yhteydessä luodaan myös käyttäjätunnusta vastaava ID, joka myöhemmin on ID, jolla opinnäytetyötä käsitellään järjestelmän sisällä.
-
+```
+Järjestelmään on ennalta tallennettu generoitu salasana, sekä käyttäjänimi. 
+Uusi salasana luodaaan kirjautumisen yhteydessä. 
+Järjestelmä tarkistaa, että uusi salasana vastaa sille asetettuja ehtoja. 
+Uuden salasanan luonnin yhteydessä luodaan myös käyttäjätunnusta vastaava ID, 
+joka myöhemmin on ID, jolla opinnäytetyötä käsitellään järjestelmän sisällä.
+```
 ### Käyttötapauksen kuvaus
 
   1	Opiskelija kirjautuu järjestelmään automaattisesti generoidulla salasanalla.      
