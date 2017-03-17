@@ -69,7 +69,7 @@ Opinnäytetöitä ladataan järjestelmään säännöllisin väliajoin, ruuhkahu
 
 Ohjaajan ja opiskelijan kuittauksella, edeltävät versiot opinnäytetyöstä voidaan poistaa.
 
-#### Lähde
+##### Lähde
 
 Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
 
