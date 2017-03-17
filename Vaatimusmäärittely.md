@@ -303,7 +303,7 @@ ER-kaavio
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+|  [REQID10202](https://github.com/outirantanen/ttos0100/wiki/Testitapaus1:-Kirjautuminen)   | Sisäänkirjautuminen | Kirjautuminen | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
