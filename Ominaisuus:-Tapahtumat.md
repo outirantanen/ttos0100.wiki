@@ -1,43 +1,37 @@
-# Kirjautuminen
+# Tapahtumien seuraaminen ja lokitiedot
 
 * Ominaisuuden vastuuhenkilö: Ode
 * Status (Ehdotus)
 
 ### Kuvaus
 
-Ensimmäiusellä kirjauduttaessa käyttäjätunnuksena toimii opiskelijasähköpostiosoite ja salasana ensimmäiselle kirjautumiselle on luoto generaattorilla, samaan tapaan kuin ammattikorkeakoulun opiskelijakohtaiseen SQl- kantaan kirjauduttaessa.
+Järjestelmän turvallisuuden vuoksi, kirjautumistiedot, ajat sekä tapahtumat tallentuvat järjestelmään. Järjestelmässä on jälitettävissä, kuka järjestelmän on kirjautunut, mistä ja milloin. Järjestelmä myös seuraa tapahtumat: lataukset, kommentit, tietojen selailut ja kenen tietoja on käsitelty.
 
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-//Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-* [Use Case 1](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)
+* [Use Case x](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* Käyttäjä (opiskelija) kirjautuu järjestelmään ensimmäistä kertaa.
-* Ylläpidon tehtävän on varmistaa onnistunut/turvallinen siäänkirjautuminen.
-
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai prototyyppi
-
-![Login](https://github.com/outirantanen/ttos0100/blob/master/kirjautuminen.PNG)
-[Prototyyppi](https://www.fluidui.com/editor/live/preview/p_EPCgBALJlfZJKhl5tbBRkq9GTTqk6Pv4.1487257549446)
+* Järjestelmän turvallisuuden ja luotettavuuden kannalta on oleelista seurata ja tallentaa lokitietoja.
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä ohjataan kirjautumisen jälkeen sivustolle, jolla salasana vaihdetaan
-* Salasanan tallentuu kanataan salattuna
+* Käyttäjä ei pysty poistamaan tai näkemään lokitietoja.
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Salasanan voi luoda vain kerran ensimmäisen kirjautumisen yhteydessä.
+* Järjestelmän logitietoja seurataan automatisoidusti, useat kirjautumisyritykset tietyllä käyttäjätunnuksella eivät ole sallittuja. Järjestelmä lukitsee ulos käyttäjän.
+
+* Järjestelmä havaitsee poikkevan suuret liikennemäärät.
+
 
 ### Ominaisuuteen liittyvät rajaukset
 
-* Salasanalla on pituus - ja merkkivaatimuksia
+* Lokitietoja voi hakea järjestelmästä vain ylläpidon toimesta.
 
 
 ### Ominaisuuuteen liittyävät testitapaukset
