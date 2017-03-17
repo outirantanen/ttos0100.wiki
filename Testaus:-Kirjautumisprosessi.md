@@ -1,16 +1,16 @@
 ### Testitapaus ID  : TCID1234
-
+```
   * Testitapauksen suunnittelija: Ode
   * Testitapauksen hyväksyjä: TestiPomo
   * Luontipvm : 16.03.2017
-
+```
 ### Päivityshistoria
-
+```
 * versio 1.2 - 30.03.2016 - Ode - Kirjautumisen autentikointi päivitetty
 * versio 1.1 - 22.03.2016 - Ode - Tyhjät linkit korjattu toimiviksi
 * versio 1.0 - 24.12.2015 - TestiPomo - testitapaus hyväksytty
 * versio 0.1 - 26.06.2015 - Ode - testitapaus luotu
-
+```
 ### Testin kuvaus
 
 1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.     
@@ -73,11 +73,11 @@ Järjestelmä ei hyväksy käyttämistä useassa välilehdessä.
 Kirjautuminen tulee aloittaa alusta, jos palvelimelle lähetetyt pyynnöt kestävät liian kauan.
 
 ### Linkit
-
+```
   * Vaatimus: [REQID10202]() Kirjautuminen   
   * Käyttötapaus: [UC12345](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)
   * Ominaisuus: [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-kirjautuminen)
-
+```
 ### Alkutilanne (Pre-state): 
 
 Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, salasana generoitu, ajanmittaus mahdollista.
@@ -107,7 +107,7 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
  * *Huomioi:* HTTPS :D 
 
 ### Testin lopputilanne (End-State)
-
+```
 1-2: Kirjautuminen onnistuu vain valideilla tunnuksilla JAMKin omasta verkosta.           
 3: Palvelimelle ei välitetä viestiä.       
 4-6: Kirjautuminen ei onnistu.      
@@ -116,7 +116,7 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 9: Kirjautuminen onnistuu.       
 10: Kirjautuminen ei onnistu.        
 11: Vasteaika alittuu.           
-
+```
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
