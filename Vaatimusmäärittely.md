@@ -50,40 +50,40 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 
 ### Profiili1
 
-[Mr Opiskelija](Profiili I)      
+[Mr Opiskelija](https://github.com/outirantanen/ttos0100/wiki/Profiili-I)      
 
 <img src = "http://free.clipartof.com/150/176-Free-Cartoon-Owl-Clipart.jpg" width ="200px"/>
 
 ### Profiili2
 
-[Mrs Opiskelija2](Profiili II)      
+[Mrs Opiskelija2](https://github.com/outirantanen/ttos0100/wiki/Profiili-II)      
 
 <img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
 
 ### Profiili3
- [Ohjaaja1](Profiili III)       
+ [Ohjaaja1](https://github.com/outirantanen/ttos0100/wiki/Profiili-III)       
 
  <img src = "http://worldartsme.com/images/paper-mario-clipart-1.jpg" width ="200px"/> 
 
 
 ### Profiili4
 
-[Ohjaaja2](Profiili IV)     
+[Ohjaaja2](https://github.com/outirantanen/ttos0100/wiki/Profiili-IV)     
 
  <img src = "http://www.pngmart.com/files/2/Luigi-PNG-Clipart.png" width ="200px"/> 
  
 
 ### Profiili5
 
-[Tilaaja](Profiili V)     
+[Tilaaja](https://github.com/outirantanen/ttos0100/wiki/Profiili-V)     
 
  <img src = "http://clipart-library.com/data_images/21050.jpg" width ="200px"/> 
 
 
 ### Profiili6
 
-[Paha-Dude](Profiili VI)    
+[Paha-Dude](https://github.com/outirantanen/ttos0100/wiki/Profiili-VI)    
 
 
  <img src = "http://worldartsme.com/images/deadpool-clipart-1.jpg" width ="200px"/> 
@@ -91,7 +91,7 @@ Jyväskylän ammattikorkeakoulussa on noin 8000 opiskelijaa ja henkilöstöä no
 
 ### Profiili7
 
-[Viranomainen](Profiili VII)
+[Viranomainen](https://github.com/outirantanen/ttos0100/wiki/Profiili-VII)
 
 
 ### Profiili8
