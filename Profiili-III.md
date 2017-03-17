@@ -25,5 +25,7 @@ Asiakas
 ```
 ### Välineet ja vehkeet:
 ```
-Kotona ja oppilaitoksessa käytössä monia monipuolisia järjestelmiä, joita Ohjaaja1 käyttää tottuneesti. Uusien järjestelmien haltuunotto ei tuota hänelle vaikeuksia.
+Kotona ja oppilaitoksessa käytössä monia monipuolisia järjestelmiä,
+joita Ohjaaja1 käyttää tottuneesti. Uusien järjestelmien haltuunotto
+ei tuota hänelle vaikeuksia.
 ```
