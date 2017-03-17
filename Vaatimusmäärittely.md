@@ -4,8 +4,8 @@
 ## Sisällysluettelo
 
 [Johdanto](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#johdatus)       
-[Palvelukuvaus][https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/_edit#palvelukuvaus]      
-[Tilaaja ja toimittaja](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/_edit#vaatimusm%C3%A4%C3%A4rittelyty%C3%B6n-tilaaja)     
+[Palvelukuvaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#palvelukuvaus)                  
+[Tilaaja ja toimittaja](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#vaatimusm%C3%A4%C3%A4rittelyty%C3%B6n-tilaaja)     
 [Asiakastarina](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakastarina)     
 [Sidosryhmät ja profiilikuvaukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 
