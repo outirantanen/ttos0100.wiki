@@ -10,22 +10,27 @@ osa-aika työtä. Voisi arvella uuden opintotukiuudistuksen lisäävään opiske
 halua valmistua hyvissä ajoin. Toisaalta opintolainan kasvatus saattaa lisätä 
 myös osa-aika työskentelyn määrää ja näinollen pitkittää valmistumista.
 ```
-##Ohjaajat     
+## Ohjaajat     
  [Ohjaaja1](Profiili III) [Ohjaaja2](Profiili IV)
-
-Ohjaajat ovat Jyväskylän ammattikorkeakoulun asiantuntijoita tai lehtoreita. Ohjaajalla on laaja-alainen kokemus ja näkemys alasta, sekä valmiudet toimia opiskelijan ohjaajana läpi opintojen viimeisen ja vaativimman jakson ajan.
-
-##Tilaaja      
+```
+Ohjaajat ovat Jyväskylän ammattikorkeakoulun asiantuntijoita tai lehtoreita. 
+Ohjaajalla on laaja-alainen kokemus ja näkemys alasta, sekä valmiudet 
+toimia opiskelijan ohjaajana läpi opintojen viimeisen ja vaativimman jakson ajan.
+```
+## Tilaaja      
 [Tilaaja](Profiili V)
-
-Tilaaja on alan organisaatio tai työpaikka, jossa opinnäytetyö käsittelee joko tutkimusta tai kehittämistä. Monet alan yrityksistä tekevät ammattikorkeakoulun kanssa tiivistä yhteistyötä.
-
-##Uhkaaja      
+```
+Tilaaja on alan organisaatio tai työpaikka, jossa opinnäytetyö käsittelee 
+joko tutkimusta tai kehittämistä. Monet alan yrityksistä tekevät 
+ammattikorkeakoulun kanssa tiivistä yhteistyötä.
+```
+## Uhkaaja      
  [Uhkaaja](Profiili VI)
-
+```
 Uhkatekijä uhkaa arvostelujärjestelmää tai tietojen luottamuksellisuutta.
-
+```
 ##Viranomainen      
  [Viranomainen](Profiili VII)
-
+```
 Viranomainen valvoo lakien ja asetuksien noudattamista.
+```
