@@ -85,58 +85,103 @@ Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luot
 
 ### Testiaskeleet (Test Steps)
 
-1:
 Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika |  |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
-
-1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.
-2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.
-3: Tarkista, että kirjautumiskenttiin voi syöttää vain vaatimusmäärittelyssä mainitut merkit/numerot.
-4: Testaa, jos kentät tai toinen kirjautumiskentistä on tyhjä.
-5: Testaa, jos yhteys ulkopuolisesta verkosta.
-6: Testaa, jos salasana unohtunut.
-7: Testaa, että kenttiin ei voi copy/pasteta. 
-8: Testaa, että eri alustoilla käytettäessä elementtejä ei katoa käyttöliittymästä.
-9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella.
-10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen.
-11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
+| 1: Kirjaudu väärällä tunnuksella. | Kirjautuminen ei onnistu. |
+| 2. Kirjaudu väärällä tunnuksella. | Kirjautuminen ei onnistu. |
+| 3. Syötä kenttiin muitakin merkkejä kuin vaatimusmäärittelyssä mainitut merkit/numerot. | Merkkejä ei lähetetä palvelimelle. |
+| 4. Jätä toinen kentistä tyhjäksi. | Kirjautuminen ei onnistu. |
+| 5. Jätä molemmat kentätä tyhjiksi. | Kirjautuminen ei onnistu. |
+| 6. Kirjaudu ulkopuolisesta verkosta. | Kirjautuminen ei onnistu. |
+| 7. Salasana unohtunut. | Uusimisprosessi käynnistyy. |
+| 8. Lisää salasana paste -toiminnolla. | Kirjautuminen ei onnistu. |
+| 9. Kirjaudu oikeilla tunnuksilla. | Kirjautuminen onnistuu. |
+| 10. Avaa usea välilähti kohteeseen ja kirjaudu sisään. | Kirjautuminen ei onnistu. |
+| 11. Mittaa kauan kirjautuminen kestää. | Palvelinvastaus alle 3s. |
 
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* HTTPS :D 
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
- - Jokainen kirjaantuminen onnistui
+1-2: Kirjautuminen onnistuu vain valideilla tunnuksilla JAMKin omasta verkosta.        
+3: Palvelimelle ei välitetä viestiä.
+4-6: Kirjautuminen ei onnistu.
+7: Salasanan uusimisprosessi käynnistyy.
+8: Kirjautuminen ei onnistu.
+9: Kirjautuminen onnistuu.
+10: Kirjautuminen ei onnistu.
+11: Vasteaika alittuu.
 
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
+1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
+PASS Kirjautuminen ei onnistu.
 
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+FAIL Kirjautminen onnistuu.
 
-esim 2:
+2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.
 
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
+PASS Kirjautuminen ei onnistu.
 
-FAIL: hälytystä ei lähetetty
+FAIL Kirjautminen onnistuu.
+
+3: Tarkista, että kirjautumiskenttiin voi syöttää vain vaatimusmäärittelyssä mainitut merkit/numerot.
+
+PASS: Muiden merkkirivien lähettäminen palvelimelle ei onnistu. Huomioi määrittelyssä salasanan maksimipituus.
+
+FAIL: Merkkien lähettäminen onnistuu.
+
+4: Testaa, jos toinen kirjautumiskentistä on tyhjä.
+
+PASS: Kirjautuminen ei etene.
+
+FAIL: Kirjautuminen etenee.
+
+5: Testaa, jos molemmat kirjautumiskentistä on tyhjä.
+
+PASS: Kirjautuminen ei etene.
+
+FAIL: Kirjautuminen etenee.
+
+6: Testaa, jos yhteys ulkopuolisesta verkosta.
+
+PASS Kirjautuminen ei onnistu.
+
+FAIL Kirjautminen onnistuu.
+
+7: Testaa, jos salasana unohtunut.
+
+PASS: Salasanan muutospyyntö etenee.
+
+FAIL: Salasanan muutospyyntö ei etene.
+
+8: Testaa, että kenttiin ei voi copy/pasteta.
+
+PASS: Salasana kenttään ei voi kopioida.
+
+FAIL: Salasanakenttään voi kopioida.
+
+9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella.
+
+PASS: Kirjautuminen onnistuu.
+
+FAIL: Kirjautuminen ei onnistu.
+
+10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen.
+
+PASS Kirjautuminen ei onnistu.
+
+FAIL Kirjautminen onnistuu.
+
+11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 %.
+
+PASS: Palvelinvastauksen aika ei ylity.
+
+FAIL: Aika Ylittyy.
