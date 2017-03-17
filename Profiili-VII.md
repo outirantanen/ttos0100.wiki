@@ -1,4 +1,4 @@
-##Viranomainen
+## Viranomainen
 ```
 Virainomainen valvoo ja velvottaa ammattikorkeakoulua noudattamaan
  esimerkiksi seuraavia lakeja:
