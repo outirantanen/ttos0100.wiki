@@ -1,6 +1,6 @@
 # Kirjautuminen
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Ode
 * Status (Ehdotus)
 
 ### Kuvaus
