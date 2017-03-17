@@ -10,7 +10,7 @@ Kun opiskelija on työstänyt opinnäytetyötä sopivaan pisteeseen, on aika lad
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-* [Use Case 1]()
+* [Use Case 2](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
