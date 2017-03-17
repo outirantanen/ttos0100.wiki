@@ -9,13 +9,12 @@
 [Asiakaspolku](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakaspolku-customer-journey)      
 [Yleinen käyttötapaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)       
 [Yleiset toiminnalliset vaatimukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)      
-[Yleiset ei-toiminnalliset vaatimukset]()       
-[Palvelu MockUp]()      
-[Tärkeimmät ominaisuudet]()     
-[Julkaisun suunnitelma]()      
-[Palvelun/ohjelmiston arkkitehtuuri]()      
-[Testaus ja laadunvarmistus]()      
-[Lähteet]()      
+[Yleiset ei-toiminnalliset vaatimukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)       
+[Palvelu MockUp](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelun-prototyyppi)      
+[Tärkeimmät ominaisuudet](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)          
+[Palvelun/ohjelmiston arkkitehtuuri](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelunohjelmiston-arkkitehtuuri)      
+[Testaus ja laadunvarmistus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#testauksen-vaatimukset-testing-requirements)      
+[Lähteet](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#dokumentit-standardit-ja-l%C3%A4hteet)      
 
 ## Johdatus
 
