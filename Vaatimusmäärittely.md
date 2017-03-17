@@ -4,11 +4,11 @@
 ## Sisällysluettelo
 
 [Asiakastarina](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakastarina)     
-[Sidosryhmät ja profiilikuvaukset]()      
-[Sidosryhmäkuva]()      
-[Asiakaspolku]()      
-[Yleinen käyttötapaus]()       
-[Yleiset toiminnalliset vaatimukset]()      
+[Sidosryhmät ja profiilikuvaukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)      
+[Sidosryhmäkuva](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)      
+[Asiakaspolku](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakaspolku-customer-journey)      
+[Yleinen käyttötapaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)       
+[Yleiset toiminnalliset vaatimukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)      
 [Yleiset ei-toiminnalliset vaatimukset]()       
 [Palvelu MockUp]()      
 [Tärkeimmät ominaisuudet]()     
