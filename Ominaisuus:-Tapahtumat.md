@@ -19,7 +19,8 @@ kommentit, tietojen selailut ja kenen tietoja on käsitelty.
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 ```
-Järjestelmän turvallisuuden ja luotettavuuden kannalta on oleelista seurata ja tallentaa lokitietoja.
+Järjestelmän turvallisuuden ja luotettavuuden kannalta on 
+oleelista seurata ja tallentaa lokitietoja.
 ```
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
