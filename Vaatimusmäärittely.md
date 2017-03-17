@@ -152,7 +152,7 @@ Opinnäytetyön ohjaaja tulee opiskelijan järjestelmänäkymään automatisoidu
 
 Järjestelmään syötetään tilaajaorganisaation tiedot manuaalisesti. Opiskelijan on syötettävä tiedot kerralla oikein, sillä tilaajan tietoja voi opiskelija muokata vain kerran, jos sattuu tekemään kirjoitusvirheen. Kun opinnäytetyö on edennyt järjestelmässä tarpeeksi pitkälle, tilaajaorganisaation eikä opiskelija tietoja voi enää muokata, muuta kuin ylläpidion toimesta. Se ei ole järjestelmä virhe, vaan järjetelmän ominaisuus.
 
-###TOTEUTUMINEN
+### TOTEUTUMINEN
 
 Opiskelija täyttää järjestelmän kalenteriin aikataulun ja toteutuksen etenemisen, jota ohjaaja voi seurata.
 
