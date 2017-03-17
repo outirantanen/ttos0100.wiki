@@ -108,80 +108,59 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Testin lopputilanne (End-State)
 
-1-2: Kirjautuminen onnistuu vain valideilla tunnuksilla JAMKin omasta verkosta.        
-3: Palvelimelle ei välitetä viestiä.
-4-6: Kirjautuminen ei onnistu.
-7: Salasanan uusimisprosessi käynnistyy.
-8: Kirjautuminen ei onnistu.
-9: Kirjautuminen onnistuu.
-10: Kirjautuminen ei onnistu.
-11: Vasteaika alittuu.
+1-2: Kirjautuminen onnistuu vain valideilla tunnuksilla JAMKin omasta verkosta.           
+3: Palvelimelle ei välitetä viestiä.       
+4-6: Kirjautuminen ei onnistu.      
+7: Salasanan uusimisprosessi käynnistyy.      
+8: Kirjautuminen ei onnistu.      
+9: Kirjautuminen onnistuu.       
+10: Kirjautuminen ei onnistu.        
+11: Vasteaika alittuu.           
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.
+| 1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
 
-PASS Kirjautuminen ei onnistu.
+| 2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
 
-FAIL Kirjautminen onnistuu.
+| 3: Tarkista, että kirjautumiskenttiin voi syöttää vain validit merkit/numerot. |  |
+| ---------- | -------------- |
+| PASS: Muiden merkkirivien lähettäminen palvelimelle ei onnistu. | FAIL: Merkkien lähettäminen onnistuu. |
 
-2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.
+| 4: Testaa, jos toinen kirjautumiskentistä on tyhjä. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen ei etene. | FAIL Kirjautuminen etenee. |
 
-PASS Kirjautuminen ei onnistu.
+| 5: Testaa, jos molemmat kirjautumiskentistä on tyhjä. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen ei etene. | FAIL Kirjautuminen etenee. |
 
-FAIL Kirjautminen onnistuu.
+| 6: Testaa, jos yhteys ulkopuolisesta verkosta. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
 
-3: Tarkista, että kirjautumiskenttiin voi syöttää vain vaatimusmäärittelyssä mainitut merkit/numerot.
+| 7: Testaa, jos salasana unohtunut. |  |
+| ---------- | -------------- |
+| PASS Salasanan muutospyyntö etenee. | FAIL Salasanan muutospyyntö ei etene. |
 
-PASS: Muiden merkkirivien lähettäminen palvelimelle ei onnistu. Huomioi määrittelyssä salasanan maksimipituus.
+| 8: Testaa, että kenttiin ei voi copy/pasteta. |  |
+| ---------- | -------------- |
+| PASS Salasana kenttään ei voi kopioida | FAIL Salasanakenttään voi kopioida. |
 
-FAIL: Merkkien lähettäminen onnistuu.
+| 9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen onnistuu. | FAIL Kirjautuminen ei onnistu. |
 
-4: Testaa, jos toinen kirjautumiskentistä on tyhjä.
+| 10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen. |  |
+| ---------- | -------------- |
+| PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
 
-PASS: Kirjautuminen ei etene.
+| 11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa. |  |
+| ---------- | -------------- |
+| PASS: Palvelinvastauksen aika ei ylity. | FAIL: Aika Ylittyy. |
 
-FAIL: Kirjautuminen etenee.
-
-5: Testaa, jos molemmat kirjautumiskentistä on tyhjä.
-
-PASS: Kirjautuminen ei etene.
-
-FAIL: Kirjautuminen etenee.
-
-6: Testaa, jos yhteys ulkopuolisesta verkosta.
-
-PASS Kirjautuminen ei onnistu.
-
-FAIL Kirjautminen onnistuu.
-
-7: Testaa, jos salasana unohtunut.
-
-PASS: Salasanan muutospyyntö etenee.
-
-FAIL: Salasanan muutospyyntö ei etene.
-
-8: Testaa, että kenttiin ei voi copy/pasteta.
-
-PASS: Salasana kenttään ei voi kopioida.
-
-FAIL: Salasanakenttään voi kopioida.
-
-9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella.
-
-PASS: Kirjautuminen onnistuu.
-
-FAIL: Kirjautuminen ei onnistu.
-
-10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen.
-
-PASS Kirjautuminen ei onnistu.
-
-FAIL Kirjautminen onnistuu.
-
-11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 %.
-
-PASS: Palvelinvastauksen aika ei ylity.
-
-FAIL: Aika Ylittyy.
