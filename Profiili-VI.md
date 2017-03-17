@@ -26,7 +26,8 @@
  
 * Rohkeimmat uskaltavat kuitenkin epäillä, että Paha-Dude näyttää keskiverto 
   kansalaiselta, käy töissä ja hänellä on ystäviä ja perhe. Koripallon sijaan 
-  Paha-Dude on valinnut pelikentäksi ohjelmistot ja verkot, ja on omassa lajissaan suvereeni.
+  Paha-Dude on valinnut pelikentäksi ohjelmistot ja verkot, ja on omassa 
+  lajissaan suvereeni.
 
 * Toisin kuin yleisesti oletetaan, Paha-Dude ei murtaudu verkkoon öisin, 
   vaan seuraa milloin verkko on aktiivisimillaan ja piiloutuu muun 
