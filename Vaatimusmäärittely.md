@@ -303,11 +303,11 @@ ER-kaavio
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-|  [REQID10202](https://github.com/outirantanen/ttos0100/wiki/Testitapaus1:-Kirjautuminen)   | Sisäänkirjautuminen | Kirjautuminen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
+|  [REQID10202: 0](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi)   | Sisäänkirjautuminen oikeilla tunnuksilla | Kirjautuminen: tunnukset | Ode | 
+|[REQID10202: 1-2](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi) | Sissäänkirjautuminen virheellisillä tunnuksilla | Kirjautuminen: tunnukset | Ode | 
+| [REQID10202: 11](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi) | Kirjautumiseen kuluva aika | Kirjautuminen: vasteaika | Ode | 
+| [REQID10202: 7](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi) | Kirjautumiskenttiin kopioiminen | Kirjautuminen: Copy/Paste | Ode | 
+| [REQID10202: 4](https://github.com/outirantanen/ttos0100/wiki/Testaus:-Kirjautumisprosessi) | Kirjautumiskentät ovat tyhjät | Kirjautuminen: blank | Ode | 
 
 
 
