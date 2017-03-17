@@ -120,8 +120,8 @@ Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-| **1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.** | |
-| |
+| 1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella. | |   |
+| | | | 
 | PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
 | 2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla. |  |
 | PASS Kirjautuminen ei onnistu. | FAIL Kirjautuminen onnistuu. |
