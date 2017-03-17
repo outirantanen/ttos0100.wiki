@@ -12,7 +12,7 @@
 * versio 0.1 - 26.06.2015 - Ode - testitapaus luotu
 ```
 ### Testin kuvaus
-
+```
 1: Tarkista, että kirjautuminen ei onnistu väärällä käyttätunnuksella.     
 2: Tarkista, että kirjautuminen ei onnistu väärällä salasanalla.     
 3: Tarkista, että kirjautumiskenttiin voi syöttää vain vaatimusmäärittelyssä mainitut merkit/numerot.      
@@ -24,7 +24,7 @@
 9: Testaa, että sisäänkirjautuminen onnistuu validilla salasanalla ja tunnuksella.       
 10: Testaa kirjautuminen, jos kirjautujalla usea ikkuna auki kohteeseen.        
 11: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 %.       
-
+```
 
 ### Testin tavoite
 
