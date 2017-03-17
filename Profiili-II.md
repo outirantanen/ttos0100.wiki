@@ -2,8 +2,10 @@
 
 <img src = "http://downloadclipart.org/do-upload/clipart/2016-03/Cartoon_Penguin_clip_art.jpg" width ="200px"/>
 
-  ### Mrs Opiskelija2 on 36 - vuotias nainen.
+  ### Mrs Opiskelija2 
+
 ```
+* 36 - vuotias nainen
 * Opiskelija2 on neljännen vuoden opiskelija
 * Hänen suuntautumisensa on kyberturvallisuus. 
 * Opiskelija2 asuu Jyväskylässä. 
