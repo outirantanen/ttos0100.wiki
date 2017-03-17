@@ -1,20 +1,22 @@
 # Opinnäytetyön lataaminen järjestelmään
-
-* Ominaisuuden vastuuhenkilö: Ode
-* Status (Ehdotus)
-
+```
+Ominaisuuden vastuuhenkilö: Ode
+Status (Ehdotus)
+```
 ### Kuvaus
-
-Kun opiskelija on työstänyt opinnäytetyötä sopivaan pisteeseen, on aika ladata se arviointijärjestelmään, jotta ohjaaja1 voi seurata sen edistystä sekä antaa neuvoja.
-
+```
+Kun opiskelija on työstänyt opinnäytetyötä sopivaan pisteeseen, 
+on aika ladata se arviointijärjestelmään, jotta ohjaaja1 voi 
+seurata edistystä sekä antaa neuvoja.
+```
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-* [Use Case 2](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II)
+* [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II)
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* Käyttäjän kannalta on edullista, että lataustapahtuma onnistuu, tiedot ei häviä ja muotoiluja ei katoa. Jatkon kannalta oleellista on, että opinnäytetyö ei poistu järjestelmästä, työtä ei voi muokata järjestelmän muut käyttäjät, eikä opinnäytetyö näy muille käyttäjille.
+Käyttäjän kannalta on edullista, että lataustapahtuma onnistuu, tiedot ei häviä ja muotoiluja ei katoa. Jatkon kannalta oleellista on, että opinnäytetyö ei poistu järjestelmästä, työtä ei voi muokata järjestelmän muut käyttäjät, eikä opinnäytetyö näy muille käyttäjille.
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
@@ -23,20 +25,20 @@ Kun opiskelija on työstänyt opinnäytetyötä sopivaan pisteeseen, on aika lad
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
-
-* Käyttäjälle tulee ilmoitus, kun lataus on onnistunut. Käyttäjälle tulee ilmoitus, jos lataus ei onnistunut.
-* Ohjaajalle tulee ilmoitus opinnäytetöistä.
-
+```
+1. Käyttäjälle tulee ilmoitus, kun lataus on onnistunut. Käyttäjälle tulee ilmoitus, jos lataus ei onnistunut.
+2. Ohjaajalle tulee ilmoitus opinnäytetöistä.
+```
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
-
-* Opinnäytetyön voi ladata järjestelmään vain tietyissä formaateissa.
-* Käyttäjän täytyy olla kirjautuneena JAMKin verkkoon.
-
+```
+1. Opinnäytetyön voi ladata järjestelmään vain tietyissä formaateissa.
+2. Käyttäjän täytyy olla kirjautuneena JAMKin verkkoon.
+```
 ### Ominaisuuteen liittyvät rajaukset
-
-* Maksimi latausaika on rajoitettu.
-* Latauksen voi tehdä vain kirjautuneena tietystä käyttäjäryhmästä.
-
+```
+1. Maksimi latausaika on rajoitettu.
+2. Latauksen voi tehdä vain kirjautuneena tietystä käyttäjäryhmästä.
+```
 
 ### Ominaisuuuteen liittyävät testitapaukset
 
