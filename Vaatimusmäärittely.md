@@ -20,7 +20,8 @@
      
 [Sidosryhmäkuva](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)      
 [Asiakaspolku](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakaspolku-customer-journey)     
-[Touchpoint](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/_edit#touchpoint) 
+[Touchpoint](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#touchpoint) 
+
 [Yleinen käyttötapaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)  
 1. [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)          
 2. [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II)       
