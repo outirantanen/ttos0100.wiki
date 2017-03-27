@@ -20,7 +20,9 @@
      
 [Sidosryhmäkuva](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)      
 [Asiakaspolku](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#asiakaspolku-customer-journey)      
-[Yleinen käyttötapaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)       
+[Yleinen käyttötapaus](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)  
+1. [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I)          
+2. [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II)                 
 [Yleiset toiminnalliset vaatimukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely/#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)      
 [Yleiset ei-toiminnalliset vaatimukset](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)       
 [Palvelu MockUp](https://github.com/outirantanen/ttos0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelun-prototyyppi) 
