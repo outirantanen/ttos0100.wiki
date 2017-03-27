@@ -196,8 +196,8 @@ Opiskelija täyttää järjestelmän kalenteriin aikataulun ja toteutuksen etene
  
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Henkilötietojen täyttäminen | kirjatuminen | Kuka vastaa | 
-| REQ002 | Tilaajan tietojen täyttäminen | Sopimus | Kuka vastaa | 
+| REQ001 | [Salasanan vaihtaminen](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I) | Kirjautuminen | Ode | 
+| REQ002 | [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II) | Järjestelmä | Ode | 
 | REQ005 | Arvostelu numeerisesti ja kirjallisesti | Arvostelun toteuttaminen | Kuka vastaa | 
 
 
