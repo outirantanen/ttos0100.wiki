@@ -282,7 +282,7 @@ Tärkeimpiä ominaisuuksia ovat sisäänkirjautuminen, uuden opinnäytetyön lis
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Kirjautuminen) | Tärkeä | Ensimmäinen kirjautuminen järjestelmään |
+| [Kirjautuminen](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-kirjautuminen) | Tärkeä | Ensimmäinen kirjautuminen järjestelmään |
 | [Aiheen syöttäminen]() | | |
 | [Tilaajan tiedot ja lyhyt kuvaus yrityksestä]() | | |
 | [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/Ominaisuus:-opn-j%C3%A4rjestelm%C3%A4%C3%A4n) | Tärkeä | Opinnäytetyön katselmus |
