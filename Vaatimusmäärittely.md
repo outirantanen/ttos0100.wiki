@@ -141,6 +141,9 @@ Opiskelija valitsee opinnäytetyön aiheen, jonka jälkeen hänelle nimitetään
 
 ![](https://github.com/outirantanen/ttos0100/blob/master/karkea_polku.PNG)
 
+### Touchpoint
+
+![](https://github.com/outirantanen/ttos0100/blob/master/Na%CC%88ytto%CC%88kuva%202017-03-27%20kello%2021.50.53.png)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
