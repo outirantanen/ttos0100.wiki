@@ -212,21 +212,27 @@ Opiskelija täyttää järjestelmän kalenteriin aikataulun ja toteutuksen etene
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ1 | Järjestelmän tulee kerätä kirjautumistietoja ja havaita poikkeavuuksia automatisoidusti. | Lokit | Ode|
-| REQ2 | Järjestelmä
-- järjestelmän pitää toimia mobiililaiteilla
-- Järjestelmän tulee tukea useita eri kieliä
+| REQ2 | Käyttöliittymä on skaalautuva | Käyttöliittymä | Ode |
+| REQ3 | Käyttöliittymä on esteetön | Käyttöliittymä | Ode |
+| REQ4 | Palvelimen vasteaika pysyy alle 3s varmentamisessa | Suorituskyky | Ode |
+| REQ5 | Järjestelmään jää varaus harkinnassa olevien laajennuksien toteutukselle (toiset kampukset) | Skaalautuvuus | Ode |
+| REQ6 | Järjestelmä tukee alussa 2000 yhtäaikaista käyttäjää | Kapasiteetti | Ode |
+| REQ7 | Talletetut opinnäytetyöt ovat haettavissa tämän järjestelmän kautta 2 vuotta | Luotettavuus | Ode |
+| REQ8 | Järjestelmä testataan ja dokumentoidaan testaussuunnitelma mukaisesti | Testaus | Ode |
+| REQ9 | Järjestelmän varmuuskopiot otetaan päivittäin | Luotettavuus | Ode |
+ 
 
 ### Suorituskyky (Performance)
 
-Järjestelmän suorituskyvyn pitää kattaa alussa Jyväskylän ammattikorkeakoulun IT - instituutin opinnäytetyiden käsittely, alustava arvio kerralla "sisässä" olevista opinnäytetöistä on noin 200 opinnäytetyötä. Jolloin järjestelmän täytyy kestää noin 550 kirjautunutta käyttäjää. Käynnistysvaiheen jälkeen järjestelmän tulee kestää Jyväskylän ammattikorkeakoulun kaikkia alojen opinnäytetyöt. Opiskelijoita on noin 8000, joista arviolta neljäsosa tekee opinnäytetyötä yhtäaikaisesti. Toisaalta järjestelmän odotetaan nopeuttavan arviointiprosessia, jolloin järjestelmän sisässä ei olisi yhtäaikaisesti niin monta opinnäytetyötä.
+Järjestelmän suorituskyvyn pitää kattaa alussa Jyväskylän ammattikorkeakoulun IT - instituutin opinnäytetyiden käsittely, alustava arvio kerralla "sisässä" olevista opinnäytetöistä on noin 200 opinnäytetyötä. Jolloin järjestelmän täytyy kestää noin 2000 kirjautunutta käyttäjää. Käynnistysvaiheen jälkeen järjestelmän tulee kestää Jyväskylän ammattikorkeakoulun kaikkia alojen opinnäytetyöt. Opiskelijoita on noin 8000, joista arviolta neljäsosa tekee opinnäytetyötä yhtäaikaisesti. Toisaalta järjestelmän odotetaan nopeuttavan arviointiprosessia, jolloin järjestelmän sisässä ei olisi yhtäaikaisesti niin monta opinnäytetyötä.
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00 | Useita yhtäaikaisesti kirjautuneita ohjaajia | Suorituskyky | Kuka vastaa | 
-| REQ01 | Useita yhtäaikaisesti kirjautuneita opiskelijoita | Suorituskyky | Kuka vastaa | 
-| REQ02 | Useita yhtäaikaisia arviointi toimintoja | Suorituskyky | Kuka vastaa | 
-| REQ03 | Useita yhtäaikaisia kirjautumisia VPN - yhteydellä | Suorituskyky | Kuka vastaa | 
-| REQ04 | Useita yhtäaikaisia kirjautumisia ulkoverkosta (tilaajat) | Suorituskyky | Kuka vastaa | 
+| REQ00 | 400 yhtäaikaisesti kirjautunutta ohjaajaa (opettaja-tunnukset) | Suorituskyky | Kuka vastaa | 
+| REQ01 | 2000 yhtäaikaisesti kirjaututta opiskelijaa (opiskelija- tunnukset) | Suorituskyky | Kuka vastaa | 
+| REQ02 | 150 yhtäaikaista arviointitoimintoa | Suorituskyky | Kuka vastaa | 
+| REQ03 | 1000 yhtäaikaisia kirjautumista VPN - yhteydellä | Suorituskyky | Kuka vastaa | 
+| REQ04 | 200 yhtäaikaista kirjautumista ulkoverkosta (tilaajat) | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus
 
@@ -235,7 +241,7 @@ Järjestelmä tulee rakentaa riittävän eheäksi kokonaisuudeksi, jotta tietoa 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00 | Tietokannas RAID0+1 | Luotettavuus | Kuka vastaa | 
-| REQ02 | Järjestelmän saavutettavuus asetetulla tasolla | Luotettavuus | Kuka vastaa | 
+| REQ02 | Järjestelmän saavutettavuus asetetulla tasolla 95 % | Luotettavuus | Kuka vastaa | 
 | REQ02 | Järjestelmä on suojattu palvelunestohyökkäyksiltä | Luotettavuus | Kuka vastaa | 
 | REQ03 | Järjestelmän kirjautumisvaihetta ei pysty ohittamaan | Luotettavuus | Kuka vastaa | 
 
