@@ -191,27 +191,29 @@ Opiskelija täyttää järjestelmän kalenteriin aikataulun ja toteutuksen etene
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-- järjestelmän tulee antaa sähköposti-ilmoitus uusista tapahtumista työtilassa (ilmoitukset)
-- Järjestelmään pitää pystyä kirjautumaan, luomaan tunnukset sekä vaihtamaan salasanaa. 
-- Järjestelmään tulee pystyä syöttämään opinnäytetyön aihe, tilaaja, ohjaavat opettajat sekä alustavat päivämäärät
-- Järjestelmään tulee pystyä syöttämään tilaajan tiedot: organisaatio, etunimi, sukunimi, sähköpostiosoite, yrityksen osoitetiedot, puhelinnumero, vastuuhenkilö..
-- Järjestelmässä tulee voida tehdä sähköiset sopimukset opinnäytetyöstä
-- järjestelmässä tulee voida seurata opinnäytetyönetenemistä, antaa palautetta opinnäytetyöstä, kysyä ohjaajalta tarvittaessa
-- kaikki arvostelut tulee olla luettavissa järjestelmän kautta.
- 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | [Salasanan vaihtaminen](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I) | Kirjautuminen | Ode | 
-| REQ002 | [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II) | Järjestelmä | Ode | 
-| REQ005 | Arvostelu numeerisesti ja kirjallisesti | Arvostelun toteuttaminen | Kuka vastaa | 
+| GENREQ001 | [Salasanan vaihtaminen](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-I) | Kirjautuminen | Ode | 
+| GENREQ002 | [Opinnäytetyön lataaminen järjestelmään](https://github.com/outirantanen/ttos0100/wiki/K%C3%A4ytt%C3%B6tapaus-II) | Järjestelmä | Ode | 
+| GENREQ003 | Arvostelu numeerisesti ja kirjallisesti | Arvostelun toteuttaminen | Kuka vastaa | 
+| GENREQ004 | järjestelmän tulee antaa sähköposti-ilmoitus uusista tapahtumista työtilassa. | Ilmoitukset | Ode |
+| GENREQ005 | Järjestelmään pitää pystyä kirjautumaan, luomaan tunnukset sekä vaihtamaan salasanaa. | Kirjautuminen | Ode |
+|GENREQ006 | Järjestelmään tulee pystyä syöttämään opinnäytetyön aihe, tilaaja, ohjaavat opettajat sekä alustavat päivämäärät. | Ode |
+|GENREQ007 | Järjestelmään tulee pystyä syöttämään tilaajan tiedot. | Tilaaja | Ode |
+| GENREQ008 | Järjestelmässä tulee voida tehdä sähköiset sopimukset opinnäytetyöstä. | Sopimukset | Ode |
+| GENREQ009 | Järjestelmässä tulee voida seurata opinnäytetyönetenemistä, antaa palautetta opinnäytetyöstä, kysyä ohjaajalta tarvittaessa | Toimunnallisuus | Ode |
+| GENREQ010 | Kaikki arvostelut tulee olla luettavissa järjestelmän kautta. | Toiminnallisuus | Ode |
+| GENREQ011 | Järjestelmän tulee toimia JAMKin  tulostuspalvelun kanssa yhteen. | Tulostaminen | Ode |
+| GENREQ012 | Järjestelmän tulee toimia useilla alustoilla VPN:n kanssa. | Toiminnallisuus | Ode |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-- Järjestelmän tulee toimia JAMKin  tulostuspalvelun kanssa yhteen
-- järjestelmän tulee kerätä kirjautumistietoja ja havaita poikkeavuuksia automatisoidusti
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| REQ1 | Järjestelmän tulee kerätä kirjautumistietoja ja havaita poikkeavuuksia automatisoidusti. | Lokit | Ode|
 - järjestelmän pitää toimia mobiililaiteilla
-- järjestelmän tulee toimia useilla alustoilla, myös MACilla, myös VPN:n kanssa MACilla
+- 
 - Järjestelmän tulee tukea useita eri kieliä
 
 ### Suorituskyky (Performance)
