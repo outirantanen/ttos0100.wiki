@@ -10,7 +10,7 @@ Outi Rantanen, K1496. TTV15S6.
 ### Tiedot
 ```
 * outi
-* Versionumero 0.9
+* Versionumero 0.99
 
 
 ```
